@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T06:18:15.583Z",
+  "fetchedAt": "2026-12-19T17:19:39.030Z",
   "total": 179,
   "verification": {
     "htmlCount": 179,
@@ -539,6 +539,6 @@
       "readyOverlap": 1
     }
   },
-  "htmlSha256": "57817f1c4f24f1e5f3ef4883509f7a40970dea59d75e8f1b545e45fc10d0545c",
+  "htmlSha256": "f186a8734314c3262de7c5b2d22da94990832bb353c922f4aa0798dfd8caeb7c",
   "markdownSha256": "cc6a6c87f58307ddd05b1237b945ffacc10afe00ef08505cdf3bfc8407e6c8a1"
 }
