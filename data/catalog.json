@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-20T22:13:43.654Z",
+  "fetchedAt": "2026-12-21T01:21:34.525Z",
   "sources": {
     "html": {
       "url": "https://corefork.telegram.org/api/links",
       "finalUrl": "https://corefork.telegram.org/api/links",
-      "sha256": "0856b1ff8e030d0481478e76342c98dcf4351cdc72f7932ca2ca419a949525cc",
+      "sha256": "604d68073f6f8fb23604fe2a438964e951a20e3add218cdc8c529778967d88e3",
       "etag": null,
       "lastModified": null
     },
