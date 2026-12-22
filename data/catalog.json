@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-22T14:54:21.955Z",
+  "fetchedAt": "2026-12-22T20:44:42.858Z",
   "sources": {
     "html": {
       "url": "https://corefork.telegram.org/api/links",
       "finalUrl": "https://corefork.telegram.org/api/links",
-      "sha256": "828ed5ab9671a1dd282164bd910521680cbd8f1a49c27624f68e760a3076eb18",
+      "sha256": "fbd0d9d4ad35fc0eb8740f80a35b3b4b581374b59ab70a3a2c1574b906903c75",
       "etag": null,
       "lastModified": null
     },
     "markdown": {
       "url": "https://corefork.telegram.org/api/links.md",
       "finalUrl": "https://corefork.telegram.org/api/links.md",
-      "sha256": "cc6a6c87f58307ddd05b1237b945ffacc10afe00ef08505cdf3bfc8407e6c8a1",
+      "sha256": "e0ddd6eb7a5f971e9c2e84438f362da202f0b1767d2bec939686ba900283d44a",
       "etag": null,
       "lastModified": null
     }
@@ -294,13 +294,13 @@
       "readyOverlap": 1
     },
     "Settings links": {
-      "htmlOptions": 340,
-      "markdownOptions": 340,
-      "commonOptions": 340,
+      "htmlOptions": 339,
+      "markdownOptions": 339,
+      "commonOptions": 339,
       "optionOverlap": 1,
-      "htmlReady": 341,
-      "markdownReady": 341,
-      "commonReady": 341,
+      "htmlReady": 340,
+      "markdownReady": 340,
+      "commonReady": 340,
       "readyOverlap": 1
     },
     "My stars links": {
@@ -561,7 +561,7 @@
       "template": "getting-started.ton/path?query#hash",
       "category": "Deep links",
       "section": "TON Sites",
-      "line": 73
+      "line": 74
     },
     {
       "id": "c49f06e04d3060a0",
@@ -575,7 +575,7 @@
       "template": "https://t.me/oauth?startapp=<token>",
       "category": "Deep links",
       "section": "OAuth links",
-      "line": 608
+      "line": 609
     },
     {
       "id": "74d9504d85368edd",
@@ -589,7 +589,7 @@
       "template": "t.me/+<hash>",
       "category": "Deep links",
       "section": "Chat invite links",
-      "line": 197
+      "line": 198
     },
     {
       "id": "5dd7b8510a76f22a",
@@ -610,14 +610,14 @@
       "template": "t.me/+<phone_number>?text=<draft_text>&profile",
       "category": "Deep links",
       "section": "Phone number links",
-      "line": 169
+      "line": 170
     },
     {
       "id": "4daed258de9ac4c9",
       "template": "t.me/<bot_username>?game=<short_name>",
       "category": "Deep links",
       "section": "Game links",
-      "line": 984
+      "line": 985
     },
     {
       "id": "85a6394bf748e668",
@@ -638,7 +638,7 @@
       "template": "t.me/<bot_username>?start=<parameter>",
       "category": "Deep links",
       "section": "Bot links",
-      "line": 889
+      "line": 890
     },
     {
       "id": "2873c2edc136302f",
@@ -687,21 +687,21 @@
       "template": "t.me/<bot_username>?startchannel&admin=<permissions>",
       "category": "Deep links",
       "section": "Group/channel bot links",
-      "line": 940
+      "line": 941
     },
     {
       "id": "12c07bc1190c9ac9",
       "template": "t.me/<bot_username>?startgroup&admin=<permissions>",
       "category": "Deep links",
       "section": "Group/channel bot links",
-      "line": 929
+      "line": 930
     },
     {
       "id": "9e8ff7fa0d154a31",
       "template": "t.me/<bot_username>?startgroup=<parameter>&admin=<permissions>",
       "category": "Deep links",
       "section": "Group/channel bot links",
-      "line": 929
+      "line": 930
     },
     {
       "id": "08cefaeac37efeb2",
@@ -715,7 +715,7 @@
       "template": "t.me/<username>?album=<album_id>",
       "category": "Deep links",
       "section": "Story album links",
-      "line": 492
+      "line": 493
     },
     {
       "id": "74c6fdd36ce603b1",
@@ -736,7 +736,7 @@
       "template": "t.me/<username>?boost",
       "category": "Deep links",
       "section": "Boost links",
-      "line": 569
+      "line": 570
     },
     {
       "id": "8a867f3125d96791",
@@ -750,84 +750,84 @@
       "template": "t.me/<username>?direct",
       "category": "Deep links",
       "section": "Monoforum links",
-      "line": 125
+      "line": 126
     },
     {
       "id": "8e84f537aa37bbdf",
       "template": "t.me/<username>?livestream",
       "category": "Deep links",
       "section": "Video chat/Livestream links",
-      "line": 362
+      "line": 363
     },
     {
       "id": "69d01ad45efa6908",
       "template": "t.me/<username>?livestream=<invite_hash>",
       "category": "Deep links",
       "section": "Video chat/Livestream links",
-      "line": 362
+      "line": 363
     },
     {
       "id": "9883ae11c80259fa",
       "template": "t.me/<username>?text=<draft_text>&profile",
       "category": "Deep links",
       "section": "Public username links",
-      "line": 95
+      "line": 96
     },
     {
       "id": "c5fff412f5f426c2",
       "template": "t.me/<username>?videochat",
       "category": "Deep links",
       "section": "Video chat/Livestream links",
-      "line": 362
+      "line": 363
     },
     {
       "id": "368cbd6e45153a96",
       "template": "t.me/<username>?videochat=<invite_hash>",
       "category": "Deep links",
       "section": "Video chat/Livestream links",
-      "line": 362
+      "line": 363
     },
     {
       "id": "db58253adf65007a",
       "template": "t.me/<username>?voicechat",
       "category": "Deep links",
       "section": "Video chat/Livestream links",
-      "line": 362
+      "line": 363
     },
     {
       "id": "4395bc28a5b358eb",
       "template": "t.me/<username>?voicechat=<invite_hash>",
       "category": "Deep links",
       "section": "Video chat/Livestream links",
-      "line": 362
+      "line": 363
     },
     {
       "id": "b07eabff2871b692",
       "template": "t.me/<username>/",
       "category": "Deep links",
       "section": "General",
-      "line": 55
+      "line": 56
     },
     {
       "id": "6746b96a15cb81ca",
       "template": "t.me/<username>/<id>?single&thread=<thread_id>&comment=<comment>&t=<media_timestamp>&task=<task_id>&option=<option_id>",
       "category": "Deep links",
       "section": "Message links",
-      "line": 243
+      "line": 244
     },
     {
       "id": "e195cce9dd35cba4",
       "template": "t.me/<username>/<thread_id>/<id>?single&comment=<comment>&t=<media_timestamp>&task=<task_id>&option=<option_id>",
       "category": "Deep links",
       "section": "Message links",
-      "line": 243
+      "line": 244
     },
     {
       "id": "72b93d7a194f67b8",
       "template": "t.me/<username>/a/<album_id>",
       "category": "Deep links",
       "section": "Story album links",
-      "line": 492
+      "line": 493
     },
     {
       "id": "392a7822ff32c1a0",
@@ -841,14 +841,14 @@
       "template": "t.me/<username>/s/<story_id>",
       "category": "Deep links",
       "section": "Story links",
-      "line": 449
+      "line": 450
     },
     {
       "id": "108b079633fdf97a",
       "template": "t.me/<username>/s/live",
       "category": "Deep links",
       "section": "Live story links",
-      "line": 471
+      "line": 472
     },
     {
       "id": "1232d320a00b0d68",
@@ -862,35 +862,35 @@
       "template": "t.me/addemoji/<slug>",
       "category": "Deep links",
       "section": "Stickerset links",
-      "line": 408
+      "line": 409
     },
     {
       "id": "b79ad7b2f7b63927",
       "template": "t.me/addlist/<slug>",
       "category": "Deep links",
       "section": "Chat folder links",
-      "line": 222
+      "line": 223
     },
     {
       "id": "8f3e5479436ac528",
       "template": "t.me/addstickers/<slug>",
       "category": "Deep links",
       "section": "Stickerset links",
-      "line": 408
+      "line": 409
     },
     {
       "id": "c01f3e652d96b375",
       "template": "t.me/addstyle/<slug>",
       "category": "Deep links",
       "section": "AI compose tone links",
-      "line": 701
+      "line": 702
     },
     {
       "id": "8b617730d270a405",
       "template": "t.me/addtheme/<name>",
       "category": "Deep links",
       "section": "Theme links",
-      "line": 679
+      "line": 680
     },
     {
       "id": "fbf7df36396e91f6",
@@ -904,105 +904,105 @@
       "template": "t.me/bg/<hex_color>",
       "category": "Deep links",
       "section": "Solid fill wallpapers",
-      "line": 746
+      "line": 747
     },
     {
       "id": "c5e6a39f7479d37e",
       "template": "t.me/bg/<hex_color1>~<hex_color2>~<hex_color3>",
       "category": "Deep links",
       "section": "Free-form gradient fill wallpapers",
-      "line": 789
+      "line": 790
     },
     {
       "id": "0354f85718a41ade",
       "template": "t.me/bg/<hex_color1>~<hex_color2>~<hex_color3>~<hex_color4>",
       "category": "Deep links",
       "section": "Free-form gradient fill wallpapers",
-      "line": 789
+      "line": 790
     },
     {
       "id": "2c67afc1e54671cf",
       "template": "t.me/bg/<slug>?intensity=<intensity>&bg_color=<bg_color>&mode=<mode>",
       "category": "Deep links",
       "section": "Solid pattern wallpapers",
-      "line": 813
+      "line": 814
     },
     {
       "id": "7784e6810da1c6f4",
       "template": "t.me/bg/<slug>?intensity=<intensity>&bg_color=<hex_color1>~<hex_color2>~<hex_color3>&mode=<mode>",
       "category": "Deep links",
       "section": "Free-form gradient pattern wallpapers",
-      "line": 862
+      "line": 863
     },
     {
       "id": "addcde8f139ff1ad",
       "template": "t.me/bg/<slug>?intensity=<intensity>&bg_color=<hex_color1>~<hex_color2>~<hex_color3>~<hex_color4>&mode=<mode>",
       "category": "Deep links",
       "section": "Free-form gradient pattern wallpapers",
-      "line": 862
+      "line": 863
     },
     {
       "id": "4ef35fd14e105fd9",
       "template": "t.me/bg/<slug>?intensity=<intensity>&bg_color=<top_color>-<bottom_color>&rotation=<rotation>&mode=<mode>",
       "category": "Deep links",
       "section": "Gradient pattern wallpapers",
-      "line": 836
+      "line": 837
     },
     {
       "id": "df267168d578b781",
       "template": "t.me/bg/<slug>?mode=<mode>",
       "category": "Deep links",
       "section": "[Image wallpapers](/api/wallpapers.md#image-wallpapers)",
-      "line": 725
+      "line": 726
     },
     {
       "id": "fc885f02c6a7722b",
       "template": "t.me/bg/<top_color>-<bottom_color>?rotation=<rotation>",
       "category": "Deep links",
       "section": "Gradient fill wallpapers",
-      "line": 766
+      "line": 767
     },
     {
       "id": "dc99ad79b3fc1138",
       "template": "t.me/boost?c=<id>",
       "category": "Deep links",
       "section": "Boost links",
-      "line": 575
+      "line": 576
     },
     {
       "id": "fe2bbf465f070aa0",
       "template": "t.me/boost/<username>",
       "category": "Deep links",
       "section": "Boost links",
-      "line": 569
+      "line": 570
     },
     {
       "id": "ca24e754b49f659d",
       "template": "t.me/c/<channel>/<id>?single&thread=<thread_id>&comment=<comment>&t=<media_timestamp>&task=<task_id>&option=<option_id>",
       "category": "Deep links",
       "section": "Message links",
-      "line": 249
+      "line": 250
     },
     {
       "id": "0f760edb84522160",
       "template": "t.me/c/<channel>/<thread_id>/<id>?single&comment=<comment>&t=<media_timestamp>&task=<task_id>&option=<option_id>",
       "category": "Deep links",
       "section": "Message links",
-      "line": 249
+      "line": 250
     },
     {
       "id": "e0f891ad66a4470d",
       "template": "t.me/c/<id>?boost",
       "category": "Deep links",
       "section": "Boost links",
-      "line": 575
+      "line": 576
     },
     {
       "id": "4d0c2f9b57562043",
       "template": "t.me/call/<slug>",
       "category": "Deep links",
       "section": "Conference links",
-      "line": 387
+      "line": 388
     },
     {
       "id": "4c44b51e13718889",
@@ -1016,7 +1016,7 @@
       "template": "t.me/contact/<token>",
       "category": "Deep links",
       "section": "Temporary profile links",
-      "line": 149
+      "line": 150
     },
     {
       "id": "32d00ffa49fae1b6",
@@ -1037,7 +1037,7 @@
       "template": "t.me/joinchat/<hash>",
       "category": "Deep links",
       "section": "Chat invite links",
-      "line": 202
+      "line": 203
     },
     {
       "id": "7f5662bbc8327d0c",
@@ -1051,28 +1051,28 @@
       "template": "t.me/m/<slug>",
       "category": "Deep links",
       "section": "Business chat links",
-      "line": 335
+      "line": 336
     },
     {
       "id": "12874cb7841d0e95",
       "template": "t.me/msg/url?url=<url>&text=<text>",
       "category": "Deep links",
       "section": "Share links",
-      "line": 305
+      "line": 306
     },
     {
       "id": "8e3ec832f2090c3c",
       "template": "t.me/newbot/<manager_bot_username>?name=<suggested_bot_name>",
       "category": "Deep links",
       "section": "Managed bot creation request links",
-      "line": 540
+      "line": 541
     },
     {
       "id": "809cd47c37844fbb",
       "template": "t.me/newbot/<manager_bot_username>/<suggested_bot_username>?name=<suggested_bot_name>",
       "category": "Deep links",
       "section": "Managed bot creation request links",
-      "line": 540
+      "line": 541
     },
     {
       "id": "5ea4063f4f5326fc",
@@ -1093,7 +1093,7 @@
       "template": "t.me/proxy?server=<server>&port=<port>&secret=<secret>",
       "category": "Deep links",
       "section": "MTProxy links",
-      "line": 634
+      "line": 635
     },
     {
       "id": "adb4361843daa664",
@@ -1107,147 +1107,147 @@
       "template": "t.me/share?url=<url>&text=<text>",
       "category": "Deep links",
       "section": "Share links",
-      "line": 305
+      "line": 306
     },
     {
       "id": "f5c7b7eb140905c3",
       "template": "t.me/share/url?url=<url>&text=<text>",
       "category": "Deep links",
       "section": "Share links",
-      "line": 305
+      "line": 306
     },
     {
       "id": "534487e58490237b",
       "template": "t.me/share/url/?url=<url>&text=<text>",
       "category": "Deep links",
       "section": "Share links",
-      "line": 305
+      "line": 306
     },
     {
       "id": "3be1ca631fd2e12a",
       "template": "t.me/socks?server=<server>&port=<port>&user=<user>&pass=<pass>",
       "category": "Deep links",
       "section": "SOCKS5 proxy links",
-      "line": 656
+      "line": 657
     },
     {
       "id": "8c74958e025a976b",
       "template": "tg://addemoji?set=<slug>",
       "category": "Deep links",
       "section": "Stickerset links",
-      "line": 414
+      "line": 415
     },
     {
       "id": "728ef371c47e3d95",
       "template": "tg://addlist?slug=<slug>",
       "category": "Deep links",
       "section": "Chat folder links",
-      "line": 227
+      "line": 228
     },
     {
       "id": "a3e3e16c30ebd1d5",
       "template": "tg://addstickers?set=<slug>",
       "category": "Deep links",
       "section": "Stickerset links",
-      "line": 414
+      "line": 415
     },
     {
       "id": "19829c795675ce28",
       "template": "tg://addstyle?slug=<slug>",
       "category": "Deep links",
       "section": "AI compose tone links",
-      "line": 706
+      "line": 707
     },
     {
       "id": "6e1079623b02b8c5",
       "template": "tg://addtheme?slug=<name>",
       "category": "Deep links",
       "section": "Theme links",
-      "line": 684
+      "line": 685
     },
     {
       "id": "f45aff12a7fe4207",
       "template": "tg://bg?color=<hex_color>",
       "category": "Deep links",
       "section": "Solid fill wallpapers",
-      "line": 751
+      "line": 752
     },
     {
       "id": "a9d8d232b1aba85b",
       "template": "tg://bg?gradient=<hex_color1>~<hex_color2>~<hex_color3>",
       "category": "Deep links",
       "section": "Free-form gradient fill wallpapers",
-      "line": 795
+      "line": 796
     },
     {
       "id": "9271a7feda7b6d96",
       "template": "tg://bg?gradient=<hex_color1>~<hex_color2>~<hex_color3>~<hex_color4>",
       "category": "Deep links",
       "section": "Free-form gradient fill wallpapers",
-      "line": 795
+      "line": 796
     },
     {
       "id": "2d42475a07ac7157",
       "template": "tg://bg?gradient=<top_color>-<bottom_color>&rotation=<rotation>",
       "category": "Deep links",
       "section": "Gradient fill wallpapers",
-      "line": 771
+      "line": 772
     },
     {
       "id": "b86014e6465ca768",
       "template": "tg://bg?slug=<slug>&intensity=<intensity>&bg_color=<bg_color>&mode=<mode>",
       "category": "Deep links",
       "section": "Solid pattern wallpapers",
-      "line": 818
+      "line": 819
     },
     {
       "id": "23b58d0ad21c6899",
       "template": "tg://bg?slug=<slug>&intensity=<intensity>&bg_color=<hex_color1>~<hex_color2>~<hex_color3>&mode=<mode>",
       "category": "Deep links",
       "section": "Free-form gradient pattern wallpapers",
-      "line": 868
+      "line": 869
     },
     {
       "id": "0f6f146243ba686d",
       "template": "tg://bg?slug=<slug>&intensity=<intensity>&bg_color=<hex_color1>~<hex_color2>~<hex_color3>~<hex_color4>&mode=<mode>",
       "category": "Deep links",
       "section": "Free-form gradient pattern wallpapers",
-      "line": 868
+      "line": 869
     },
     {
       "id": "4f51bf92c39a7e7d",
       "template": "tg://bg?slug=<slug>&intensity=<intensity>&bg_color=<top_color>-<bottom_color>&rotation=<rotation>&mode=<mode>",
       "category": "Deep links",
       "section": "Gradient pattern wallpapers",
-      "line": 841
+      "line": 842
     },
     {
       "id": "72d485bdf8e42396",
       "template": "tg://bg?slug=<slug>&mode=<mode>",
       "category": "Deep links",
       "section": "[Image wallpapers](/api/wallpapers.md#image-wallpapers)",
-      "line": 730
+      "line": 731
     },
     {
       "id": "e0e0e17554c40d9e",
       "template": "tg://boost?channel=<id>",
       "category": "Deep links",
       "section": "Boost links",
-      "line": 585
+      "line": 586
     },
     {
       "id": "6cb4d2c0af3cf42f",
       "template": "tg://boost?domain=<username>",
       "category": "Deep links",
       "section": "Boost links",
-      "line": 580
+      "line": 581
     },
     {
       "id": "ccb867480b7e4a85",
       "template": "tg://call?slug=<slug>",
       "category": "Deep links",
       "section": "Conference links",
-      "line": 392
+      "line": 393
     },
     {
       "id": "4d52853abd41390d",
@@ -1282,7 +1282,7 @@
       "template": "tg://contact?token=<token>",
       "category": "Deep links",
       "section": "Temporary profile links",
-      "line": 154
+      "line": 155
     },
     {
       "id": "be0fb4501b3599e9",
@@ -1324,7 +1324,7 @@
       "template": "tg://join?invite=<hash>",
       "category": "Deep links",
       "section": "Chat invite links",
-      "line": 207
+      "line": 208
     },
     {
       "id": "b1aef9faac0ce9e7",
@@ -1345,14 +1345,14 @@
       "template": "tg://message?slug=<slug>",
       "category": "Deep links",
       "section": "Business chat links",
-      "line": 340
+      "line": 341
     },
     {
       "id": "3d8475c99b362a63",
       "template": "tg://msg_url?url=<url>&text=<text>",
       "category": "Deep links",
       "section": "Share links",
-      "line": 310
+      "line": 311
     },
     {
       "id": "a1ef5fd8bc051a4c",
@@ -1387,7 +1387,7 @@
       "template": "tg://newbot?manager=<manager_bot_username>&username=<suggested_bot_username>&name=<suggested_bot_name>",
       "category": "Deep links",
       "section": "Managed bot creation request links",
-      "line": 545
+      "line": 546
     },
     {
       "id": "2aa5686c988a4000",
@@ -1401,7 +1401,7 @@
       "template": "tg://oauth?token=<token>",
       "category": "Deep links",
       "section": "OAuth links",
-      "line": 615
+      "line": 616
     },
     {
       "id": "4475c716aee0c79b",
@@ -1422,14 +1422,14 @@
       "template": "tg://post",
       "category": "Deep links",
       "section": "Post story links",
-      "line": 514
+      "line": 515
     },
     {
       "id": "a1696e17f08f707a",
       "template": "tg://post/<content_type>",
       "category": "Deep links",
       "section": "Post story links",
-      "line": 514
+      "line": 515
     },
     {
       "id": "dc8184635262e3c7",
@@ -1450,14 +1450,14 @@
       "template": "tg://privatepost?channel=<channel>&post=<id>&single&thread=<thread_id>&comment=<comment>&t=<media_timestamp>&task=<task_id>&option=<option_id>",
       "category": "Deep links",
       "section": "Message links",
-      "line": 259
+      "line": 260
     },
     {
       "id": "5bd99e748c54ffe1",
       "template": "tg://proxy?server=<server>&port=<port>&secret=<secret>",
       "category": "Deep links",
       "section": "MTProxy links",
-      "line": 639
+      "line": 640
     },
     {
       "id": "e69b278ec8480534",
@@ -1471,7 +1471,7 @@
       "template": "tg://resolve?domain=<bot_username>&game=<short_name>",
       "category": "Deep links",
       "section": "Game links",
-      "line": 989
+      "line": 990
     },
     {
       "id": "92de10a77a03e660",
@@ -1492,7 +1492,7 @@
       "template": "tg://resolve?domain=<bot_username>&start=<parameter>",
       "category": "Deep links",
       "section": "Bot links",
-      "line": 894
+      "line": 895
     },
     {
       "id": "23edccb78e409b3d",
@@ -1541,28 +1541,28 @@
       "template": "tg://resolve?domain=<bot_username>&startchannel&admin=<permissions>",
       "category": "Deep links",
       "section": "Group/channel bot links",
-      "line": 945
+      "line": 946
     },
     {
       "id": "1457c9e19cd42020",
       "template": "tg://resolve?domain=<bot_username>&startgroup&admin=<permissions>",
       "category": "Deep links",
       "section": "Group/channel bot links",
-      "line": 935
+      "line": 936
     },
     {
       "id": "49a8874e579ad13b",
       "template": "tg://resolve?domain=<bot_username>&startgroup=<parameter>&admin=<permissions>",
       "category": "Deep links",
       "section": "Group/channel bot links",
-      "line": 935
+      "line": 936
     },
     {
       "id": "ac400acf021233a0",
       "template": "tg://resolve?domain=<username>&album=<album_id>",
       "category": "Deep links",
       "section": "Story album links",
-      "line": 497
+      "line": 498
     },
     {
       "id": "8d039cf8b44f612c",
@@ -1590,84 +1590,84 @@
       "template": "tg://resolve?domain=<username>&direct",
       "category": "Deep links",
       "section": "Monoforum links",
-      "line": 130
+      "line": 131
     },
     {
       "id": "6756d4b76b268556",
       "template": "tg://resolve?domain=<username>&livestream",
       "category": "Deep links",
       "section": "Video chat/Livestream links",
-      "line": 372
+      "line": 373
     },
     {
       "id": "a0e16f68eab98a1b",
       "template": "tg://resolve?domain=<username>&livestream=<invite_hash>",
       "category": "Deep links",
       "section": "Video chat/Livestream links",
-      "line": 372
+      "line": 373
     },
     {
       "id": "6dd4a357b2bc8677",
       "template": "tg://resolve?domain=<username>&post=<id>&single&thread=<thread_id>&comment=<comment>&t=<media_timestamp>&task=<task_id>&option=<option_id>",
       "category": "Deep links",
       "section": "Message links",
-      "line": 254
+      "line": 255
     },
     {
       "id": "7987d03a2e719e58",
       "template": "tg://resolve?domain=<username>&story=<story_id>",
       "category": "Deep links",
       "section": "Story links",
-      "line": 454
+      "line": 455
     },
     {
       "id": "7bf59197598dd438",
       "template": "tg://resolve?domain=<username>&story=live",
       "category": "Deep links",
       "section": "Live story links",
-      "line": 476
+      "line": 477
     },
     {
       "id": "7e8d8818327ace29",
       "template": "tg://resolve?domain=<username>&text=<draft_text>&profile",
       "category": "Deep links",
       "section": "Public username links",
-      "line": 100
+      "line": 101
     },
     {
       "id": "bb64306381d348c6",
       "template": "tg://resolve?domain=<username>&videochat",
       "category": "Deep links",
       "section": "Video chat/Livestream links",
-      "line": 372
+      "line": 373
     },
     {
       "id": "547565f1a51e0167",
       "template": "tg://resolve?domain=<username>&videochat=<invite_hash>",
       "category": "Deep links",
       "section": "Video chat/Livestream links",
-      "line": 372
+      "line": 373
     },
     {
       "id": "c006e95f195caaaf",
       "template": "tg://resolve?domain=<username>&voicechat",
       "category": "Deep links",
       "section": "Video chat/Livestream links",
-      "line": 372
+      "line": 373
     },
     {
       "id": "670d5519025fa17e",
       "template": "tg://resolve?domain=<username>&voicechat=<invite_hash>",
       "category": "Deep links",
       "section": "Video chat/Livestream links",
-      "line": 372
+      "line": 373
     },
     {
       "id": "2ca0bbabfdd82d06",
       "template": "tg://resolve?domain=oauth&startapp=<token>",
       "category": "Deep links",
       "section": "OAuth links",
-      "line": 615
+      "line": 616
     },
     {
       "id": "389dd26d940ef81a",
@@ -1695,7 +1695,7 @@
       "template": "tg://resolve?phone=<phone_number>&text=<draft_text>&profile",
       "category": "Deep links",
       "section": "Phone number links",
-      "line": 174
+      "line": 175
     },
     {
       "id": "62fff54ac600a1f7",
@@ -1709,14 +1709,14 @@
       "template": "tg://settings",
       "category": "Deep links",
       "section": "Settings links",
-      "line": 1006
+      "line": 1007
     },
     {
       "id": "ef3020c4f469a888",
       "template": "tg://settings/<path>",
       "category": "Deep links",
       "section": "Settings links",
-      "line": 1006
+      "line": 1007
     },
     {
       "id": "c9da88eb87d7f720",
@@ -1737,7 +1737,7 @@
       "template": "tg://socks?server=<server>&port=<port>&user=<user>&pass=<pass>",
       "category": "Deep links",
       "section": "SOCKS5 proxy links",
-      "line": 661
+      "line": 662
     },
     {
       "id": "c9ae3ba9344daf3b",
@@ -1800,14 +1800,14 @@
       "template": "tonsite://",
       "category": "Deep links",
       "section": "TON Sites",
-      "line": 69
+      "line": 70
     },
     {
       "id": "2b5c98a1fad6d3dd",
       "template": "tonsite://somesite.domain/path?query#hash",
       "category": "Deep links",
       "section": "TON Sites",
-      "line": 67
+      "line": 68
     }
   ],
   "families": [
@@ -3023,7 +3023,6 @@
         "stars/gift",
         "stars/earn",
         "themes",
-        "ton",
         "saved-messages",
         "calls",
         "calls/all",
@@ -3386,10 +3385,9 @@
         "tg://settings/stars/gift",
         "tg://settings/stars/stats",
         "tg://settings/stars/top-up",
-        "tg://settings/themes",
-        "tg://settings/ton"
+        "tg://settings/themes"
       ],
-      "documentation": "Used to bring the user to the app settings, optionally directly opening a specific settings page or subsection.  \n\n`tg:` syntax:\n```\ntg://settings\ntg://settings/<path>\n```\n\nIf no `<path>` is specified, the top-level settings page is opened.  \n\nOtherwise, `<path>` is a slash-separated identifier of the specific settings page or subsection to open. Clients should recognize the values listed below, gracefully falling back to the closest recognized parent page (or, failing that, the top-level settings page) for any unrecognized or only partially-recognized `<path>`.  \n\n<!-- start settings paths -->\n\n- `appearance`\n- `appearance/themes`\n- `appearance/themes/edit`\n- `appearance/themes/create`\n- `appearance/wallpapers`\n- `appearance/wallpapers/edit`\n- `appearance/wallpapers/set`\n- `appearance/wallpapers/choose-photo`\n- `appearance/your-color/profile`\n- `appearance/your-color/profile/add-icons`\n- `appearance/your-color/profile/use-gift`\n- `appearance/your-color/profile/reset`\n- `appearance/your-color/name`\n- `appearance/your-color/name/add-icons`\n- `appearance/your-color/name/use-gift`\n- `appearance/night-mode`\n- `appearance/auto-night-mode`\n- `appearance/text-size`\n- `appearance/text-size/use-system`\n- `appearance/message-corners`\n- `appearance/animations`\n- `appearance/stickers-and-emoji`\n- `appearance/stickers-and-emoji/edit`\n- `appearance/stickers-and-emoji/trending`\n- `appearance/stickers-and-emoji/archived`\n- `appearance/stickers-and-emoji/archived/edit`\n- `appearance/stickers-and-emoji/emoji`\n- `appearance/stickers-and-emoji/emoji/edit`\n- `appearance/stickers-and-emoji/emoji/archived`\n- `appearance/stickers-and-emoji/emoji/archived/edit`\n- `appearance/stickers-and-emoji/emoji/suggest`\n- `appearance/stickers-and-emoji/emoji/quick-reaction`\n- `appearance/stickers-and-emoji/emoji/quick-reaction/choose`\n- `appearance/stickers-and-emoji/suggest-by-emoji`\n- `appearance/stickers-and-emoji/large-emoji`\n- `appearance/stickers-and-emoji/dynamic-order`\n- `appearance/stickers-and-emoji/emoji/show-more`\n- `appearance/app-icon`\n- `appearance/tap-for-next-media`\n- `ask-question`\n- `auto_delete`\n- `business`\n- `business/do-not-hide-ads`\n- `change_number`\n- `chat/browser`\n- `chat/browser/enable-browser`\n- `chat/browser/clear-cookies`\n- `chat/browser/clear-cache`\n- `chat/browser/history`\n- `chat/browser/clear-history`\n- `chat/browser/never-open`\n- `chat/browser/clear-list`\n- `chat/browser/search`\n- `data`\n- `data/storage`\n- `data/storage/edit`\n- `data/storage/auto-remove`\n- `data/storage/clear-cache`\n- `data/storage/max-cache`\n- `data/usage`\n- `data/usage/mobile`\n- `data/usage/wifi`\n- `data/usage/reset`\n- `data/usage/roaming`\n- `data/auto-download/mobile`\n- `data/auto-download/mobile/enable`\n- `data/auto-download/mobile/usage`\n- `data/auto-download/mobile/photos`\n- `data/auto-download/mobile/stories`\n- `data/auto-download/mobile/videos`\n- `data/auto-download/mobile/files`\n- `data/auto-download/wifi`\n- `data/auto-download/wifi/enable`\n- `data/auto-download/wifi/usage`\n- `data/auto-download/wifi/photos`\n- `data/auto-download/wifi/stories`\n- `data/auto-download/wifi/videos`\n- `data/auto-download/wifi/files`\n- `data/auto-download/roaming`\n- `data/auto-download/roaming/enable`\n- `data/auto-download/roaming/usage`\n- `data/auto-download/roaming/photos`\n- `data/auto-download/roaming/stories`\n- `data/auto-download/roaming/videos`\n- `data/auto-download/roaming/files`\n- `data/auto-download/reset`\n- `data/save-to-photos/chats`\n- `data/save-to-photos/chats/max-video-size`\n- `data/save-to-photos/chats/add-exception`\n- `data/save-to-photos/chats/delete-all`\n- `data/save-to-photos/groups`\n- `data/save-to-photos/groups/max-video-size`\n- `data/save-to-photos/groups/add-exception`\n- `data/save-to-photos/groups/delete-all`\n- `data/save-to-photos/channels`\n- `data/save-to-photos/channels/max-video-size`\n- `data/save-to-photos/channels/add-exception`\n- `data/save-to-photos/channels/delete-all`\n- `data/less-data-calls`\n- `data/open-links`\n- `data/share-sheet`\n- `data/share-sheet/suggested-chats`\n- `data/share-sheet/suggest-by`\n- `data/share-sheet/reset`\n- `data/saved-edited-photos`\n- `data/pause-music`\n- `data/raise-to-listen`\n- `data/raise-to-speak`\n- `data/show-18-content`\n- `data/proxy`\n- `data/proxy/edit`\n- `data/proxy/use-proxy`\n- `data/proxy/add-proxy`\n- `data/proxy/share-list`\n- `data/proxy/use-for-calls`\n- `devices`\n- `devices/edit`\n- `devices/link-desktop`\n- `devices/terminate-sessions`\n- `devices/auto-terminate`\n- `edit`\n- `edit/set-photo`\n- `edit/first-name`\n- `edit/last-name`\n- `edit/bio`\n- `edit/birthday`\n- `edit/change-number`\n- `edit/username`\n- `edit/your-color`\n- `edit/channel`\n- `edit/add-account`\n- `edit/log-out`\n- `edit_profile`\n- `emoji-status`\n- `profile-color/profile`\n- `profile-color/profile/add-icons`\n- `profile-color/profile/use-gift`\n- `profile-color/name`\n- `profile-color/name/add-icons`\n- `profile-color/name/use-gift`\n- `profile-photo/use-emoji`\n- `faq`\n- `features`\n- `folders`\n- `folders/edit`\n- `folders/create`\n- `folders/add-recommended`\n- `folders/show-tags`\n- `folders/tab-view`\n- `language`\n- `language/show-button`\n- `language/translate-chats`\n- `language/do-not-translate`\n- `login_email`\n- `notifications`\n- `notifications/accounts`\n- `notifications/private-chats`\n- `notifications/private-chats/edit`\n- `notifications/private-chats/show`\n- `notifications/private-chats/preview`\n- `notifications/private-chats/sound`\n- `notifications/private-chats/add-exception`\n- `notifications/private-chats/delete-exceptions`\n- `notifications/private-chats/light-color`\n- `notifications/private-chats/vibrate`\n- `notifications/private-chats/priority`\n- `notifications/groups`\n- `notifications/groups/edit`\n- `notifications/groups/show`\n- `notifications/groups/preview`\n- `notifications/groups/sound`\n- `notifications/groups/add-exception`\n- `notifications/groups/delete-exceptions`\n- `notifications/groups/light-color`\n- `notifications/groups/vibrate`\n- `notifications/groups/priority`\n- `notifications/channels`\n- `notifications/channels/edit`\n- `notifications/channels/show`\n- `notifications/channels/preview`\n- `notifications/channels/sound`\n- `notifications/channels/add-exception`\n- `notifications/channels/delete-exceptions`\n- `notifications/channels/light-color`\n- `notifications/channels/vibrate`\n- `notifications/channels/priority`\n- `notifications/stories`\n- `notifications/stories/new`\n- `notifications/stories/important`\n- `notifications/stories/show-sender`\n- `notifications/stories/sound`\n- `notifications/stories/add-exception`\n- `notifications/stories/delete-exceptions`\n- `notifications/stories/light-color`\n- `notifications/stories/vibrate`\n- `notifications/stories/priority`\n- `notifications/reactions`\n- `notifications/reactions/messages`\n- `notifications/reactions/stories`\n- `notifications/reactions/show-sender`\n- `notifications/reactions/sound`\n- `notifications/reactions/light-color`\n- `notifications/reactions/vibrate`\n- `notifications/reactions/priority`\n- `notifications/in-app-sounds`\n- `notifications/in-app-vibrate`\n- `notifications/in-app-preview`\n- `notifications/in-chat-sounds`\n- `notifications/in-app-popup`\n- `notifications/lock-screen-names`\n- `notifications/include-channels`\n- `notifications/include-muted-chats`\n- `notifications/count-unread-messages`\n- `notifications/new-contacts`\n- `notifications/pinned-messages`\n- `notifications/reset`\n- `notifications/web`\n- `power-saving`\n- `power-saving/videos`\n- `power-saving/gifs`\n- `power-saving/stickers`\n- `power-saving/emoji`\n- `power-saving/effects`\n- `power-saving/preload`\n- `power-saving/background`\n- `power-saving/call-animations`\n- `power-saving/particles`\n- `power-saving/transitions`\n- `password`\n- `phone_privacy`\n- `premium`\n- `privacy`\n- `privacy/blocked`\n- `privacy/blocked/edit`\n- `privacy/blocked/block-user`\n- `privacy/blocked/block-user/chats`\n- `privacy/blocked/block-user/contacts`\n- `privacy/active-websites`\n- `privacy/active-websites/edit`\n- `privacy/active-websites/disconnect-all`\n- `privacy/passcode`\n- `privacy/passcode/disable`\n- `privacy/passcode/change`\n- `privacy/passcode/auto-lock`\n- `privacy/passcode/face-id`\n- `privacy/passcode/fingerprint`\n- `privacy/2sv`\n- `privacy/2sv/change`\n- `privacy/2sv/disable`\n- `privacy/2sv/change-email`\n- `privacy/passkey`\n- `privacy/passkey/create`\n- `privacy/auto-delete`\n- `privacy/auto-delete/set-custom`\n- `privacy/login-email`\n- `privacy/phone-number`\n- `privacy/phone-number/never`\n- `privacy/phone-number/always`\n- `privacy/last-seen`\n- `privacy/last-seen/never`\n- `privacy/last-seen/always`\n- `privacy/last-seen/hide-read-time`\n- `privacy/profile-photos`\n- `privacy/profile-photos/never`\n- `privacy/profile-photos/always`\n- `privacy/profile-photos/set-public`\n- `privacy/profile-photos/update-public`\n- `privacy/profile-photos/remove-public`\n- `privacy/bio`\n- `privacy/bio/never`\n- `privacy/bio/always`\n- `privacy/gifts`\n- `privacy/gifts/show-icon`\n- `privacy/gifts/never`\n- `privacy/gifts/always`\n- `privacy/gifts/accepted-types`\n- `privacy/birthday`\n- `privacy/birthday/add`\n- `privacy/birthday/never`\n- `privacy/birthday/always`\n- `privacy/saved-music`\n- `privacy/saved-music/never`\n- `privacy/saved-music/always`\n- `privacy/forwards`\n- `privacy/forwards/never`\n- `privacy/forwards/always`\n- `privacy/calls`\n- `privacy/calls/never`\n- `privacy/calls/always`\n- `privacy/calls/p2p`\n- `privacy/calls/p2p/never`\n- `privacy/calls/p2p/always`\n- `privacy/calls/ios-integration`\n- `privacy/voice`\n- `privacy/voice/never`\n- `privacy/voice/always`\n- `privacy/messages`\n- `privacy/messages/set-price`\n- `privacy/messages/exceptions`\n- `privacy/invites`\n- `privacy/invites/never`\n- `privacy/invites/always`\n- `privacy/self-destruct`\n- `privacy/data-settings`\n- `privacy/data-settings/sync-contacts`\n- `privacy/data-settings/delete-synced`\n- `privacy/data-settings/suggest-contacts`\n- `privacy/data-settings/delete-cloud-drafts`\n- `privacy/data-settings/clear-payment-info`\n- `privacy/data-settings/link-previews`\n- `privacy/data-settings/bot-settings`\n- `privacy/data-settings/map-provider`\n- `privacy/archive-and-mute`\n- `privacy-policy`\n- `qr-code`\n- `qr-code/share`\n- `qr-code/scan`\n- `search`\n- `send-gift`\n- `send-gift/self`\n- `stars`\n- `stars/top-up`\n- `stars/stats`\n- `stars/gift`\n- `stars/earn`\n- `themes`\n- `ton`\n- `saved-messages`\n- `calls`\n- `calls/all`\n- `calls/missed`\n- `calls/edit`\n- `calls/show-tab`\n- `calls/start-call`\n- `my-profile`\n- `my-profile/posts`\n- `my-profile/posts/all-stories`\n- `my-profile/posts/add-album`\n- `my-profile/gifts`\n- `my-profile/archived-posts`\n\n<!-- end settings paths -->\n\nParameters:\n\n| Name | Optional | Description |\n| --- | :---: | --- |\n| `path` | Optional | Slash-separated identifier of the settings page or subsection to open; if absent, the top-level settings page is opened. Must be one of the values listed above. |"
+      "documentation": "Used to bring the user to the app settings, optionally directly opening a specific settings page or subsection.  \n\n`tg:` syntax:\n```\ntg://settings\ntg://settings/<path>\n```\n\nIf no `<path>` is specified, the top-level settings page is opened.  \n\nOtherwise, `<path>` is a slash-separated identifier of the specific settings page or subsection to open. Clients should recognize the values listed below, gracefully falling back to the closest recognized parent page (or, failing that, the top-level settings page) for any unrecognized or only partially-recognized `<path>`.  \n\n<!-- start settings paths -->\n\n- `appearance`\n- `appearance/themes`\n- `appearance/themes/edit`\n- `appearance/themes/create`\n- `appearance/wallpapers`\n- `appearance/wallpapers/edit`\n- `appearance/wallpapers/set`\n- `appearance/wallpapers/choose-photo`\n- `appearance/your-color/profile`\n- `appearance/your-color/profile/add-icons`\n- `appearance/your-color/profile/use-gift`\n- `appearance/your-color/profile/reset`\n- `appearance/your-color/name`\n- `appearance/your-color/name/add-icons`\n- `appearance/your-color/name/use-gift`\n- `appearance/night-mode`\n- `appearance/auto-night-mode`\n- `appearance/text-size`\n- `appearance/text-size/use-system`\n- `appearance/message-corners`\n- `appearance/animations`\n- `appearance/stickers-and-emoji`\n- `appearance/stickers-and-emoji/edit`\n- `appearance/stickers-and-emoji/trending`\n- `appearance/stickers-and-emoji/archived`\n- `appearance/stickers-and-emoji/archived/edit`\n- `appearance/stickers-and-emoji/emoji`\n- `appearance/stickers-and-emoji/emoji/edit`\n- `appearance/stickers-and-emoji/emoji/archived`\n- `appearance/stickers-and-emoji/emoji/archived/edit`\n- `appearance/stickers-and-emoji/emoji/suggest`\n- `appearance/stickers-and-emoji/emoji/quick-reaction`\n- `appearance/stickers-and-emoji/emoji/quick-reaction/choose`\n- `appearance/stickers-and-emoji/suggest-by-emoji`\n- `appearance/stickers-and-emoji/large-emoji`\n- `appearance/stickers-and-emoji/dynamic-order`\n- `appearance/stickers-and-emoji/emoji/show-more`\n- `appearance/app-icon`\n- `appearance/tap-for-next-media`\n- `ask-question`\n- `auto_delete`\n- `business`\n- `business/do-not-hide-ads`\n- `change_number`\n- `chat/browser`\n- `chat/browser/enable-browser`\n- `chat/browser/clear-cookies`\n- `chat/browser/clear-cache`\n- `chat/browser/history`\n- `chat/browser/clear-history`\n- `chat/browser/never-open`\n- `chat/browser/clear-list`\n- `chat/browser/search`\n- `data`\n- `data/storage`\n- `data/storage/edit`\n- `data/storage/auto-remove`\n- `data/storage/clear-cache`\n- `data/storage/max-cache`\n- `data/usage`\n- `data/usage/mobile`\n- `data/usage/wifi`\n- `data/usage/reset`\n- `data/usage/roaming`\n- `data/auto-download/mobile`\n- `data/auto-download/mobile/enable`\n- `data/auto-download/mobile/usage`\n- `data/auto-download/mobile/photos`\n- `data/auto-download/mobile/stories`\n- `data/auto-download/mobile/videos`\n- `data/auto-download/mobile/files`\n- `data/auto-download/wifi`\n- `data/auto-download/wifi/enable`\n- `data/auto-download/wifi/usage`\n- `data/auto-download/wifi/photos`\n- `data/auto-download/wifi/stories`\n- `data/auto-download/wifi/videos`\n- `data/auto-download/wifi/files`\n- `data/auto-download/roaming`\n- `data/auto-download/roaming/enable`\n- `data/auto-download/roaming/usage`\n- `data/auto-download/roaming/photos`\n- `data/auto-download/roaming/stories`\n- `data/auto-download/roaming/videos`\n- `data/auto-download/roaming/files`\n- `data/auto-download/reset`\n- `data/save-to-photos/chats`\n- `data/save-to-photos/chats/max-video-size`\n- `data/save-to-photos/chats/add-exception`\n- `data/save-to-photos/chats/delete-all`\n- `data/save-to-photos/groups`\n- `data/save-to-photos/groups/max-video-size`\n- `data/save-to-photos/groups/add-exception`\n- `data/save-to-photos/groups/delete-all`\n- `data/save-to-photos/channels`\n- `data/save-to-photos/channels/max-video-size`\n- `data/save-to-photos/channels/add-exception`\n- `data/save-to-photos/channels/delete-all`\n- `data/less-data-calls`\n- `data/open-links`\n- `data/share-sheet`\n- `data/share-sheet/suggested-chats`\n- `data/share-sheet/suggest-by`\n- `data/share-sheet/reset`\n- `data/saved-edited-photos`\n- `data/pause-music`\n- `data/raise-to-listen`\n- `data/raise-to-speak`\n- `data/show-18-content`\n- `data/proxy`\n- `data/proxy/edit`\n- `data/proxy/use-proxy`\n- `data/proxy/add-proxy`\n- `data/proxy/share-list`\n- `data/proxy/use-for-calls`\n- `devices`\n- `devices/edit`\n- `devices/link-desktop`\n- `devices/terminate-sessions`\n- `devices/auto-terminate`\n- `edit`\n- `edit/set-photo`\n- `edit/first-name`\n- `edit/last-name`\n- `edit/bio`\n- `edit/birthday`\n- `edit/change-number`\n- `edit/username`\n- `edit/your-color`\n- `edit/channel`\n- `edit/add-account`\n- `edit/log-out`\n- `edit_profile`\n- `emoji-status`\n- `profile-color/profile`\n- `profile-color/profile/add-icons`\n- `profile-color/profile/use-gift`\n- `profile-color/name`\n- `profile-color/name/add-icons`\n- `profile-color/name/use-gift`\n- `profile-photo/use-emoji`\n- `faq`\n- `features`\n- `folders`\n- `folders/edit`\n- `folders/create`\n- `folders/add-recommended`\n- `folders/show-tags`\n- `folders/tab-view`\n- `language`\n- `language/show-button`\n- `language/translate-chats`\n- `language/do-not-translate`\n- `login_email`\n- `notifications`\n- `notifications/accounts`\n- `notifications/private-chats`\n- `notifications/private-chats/edit`\n- `notifications/private-chats/show`\n- `notifications/private-chats/preview`\n- `notifications/private-chats/sound`\n- `notifications/private-chats/add-exception`\n- `notifications/private-chats/delete-exceptions`\n- `notifications/private-chats/light-color`\n- `notifications/private-chats/vibrate`\n- `notifications/private-chats/priority`\n- `notifications/groups`\n- `notifications/groups/edit`\n- `notifications/groups/show`\n- `notifications/groups/preview`\n- `notifications/groups/sound`\n- `notifications/groups/add-exception`\n- `notifications/groups/delete-exceptions`\n- `notifications/groups/light-color`\n- `notifications/groups/vibrate`\n- `notifications/groups/priority`\n- `notifications/channels`\n- `notifications/channels/edit`\n- `notifications/channels/show`\n- `notifications/channels/preview`\n- `notifications/channels/sound`\n- `notifications/channels/add-exception`\n- `notifications/channels/delete-exceptions`\n- `notifications/channels/light-color`\n- `notifications/channels/vibrate`\n- `notifications/channels/priority`\n- `notifications/stories`\n- `notifications/stories/new`\n- `notifications/stories/important`\n- `notifications/stories/show-sender`\n- `notifications/stories/sound`\n- `notifications/stories/add-exception`\n- `notifications/stories/delete-exceptions`\n- `notifications/stories/light-color`\n- `notifications/stories/vibrate`\n- `notifications/stories/priority`\n- `notifications/reactions`\n- `notifications/reactions/messages`\n- `notifications/reactions/stories`\n- `notifications/reactions/show-sender`\n- `notifications/reactions/sound`\n- `notifications/reactions/light-color`\n- `notifications/reactions/vibrate`\n- `notifications/reactions/priority`\n- `notifications/in-app-sounds`\n- `notifications/in-app-vibrate`\n- `notifications/in-app-preview`\n- `notifications/in-chat-sounds`\n- `notifications/in-app-popup`\n- `notifications/lock-screen-names`\n- `notifications/include-channels`\n- `notifications/include-muted-chats`\n- `notifications/count-unread-messages`\n- `notifications/new-contacts`\n- `notifications/pinned-messages`\n- `notifications/reset`\n- `notifications/web`\n- `power-saving`\n- `power-saving/videos`\n- `power-saving/gifs`\n- `power-saving/stickers`\n- `power-saving/emoji`\n- `power-saving/effects`\n- `power-saving/preload`\n- `power-saving/background`\n- `power-saving/call-animations`\n- `power-saving/particles`\n- `power-saving/transitions`\n- `password`\n- `phone_privacy`\n- `premium`\n- `privacy`\n- `privacy/blocked`\n- `privacy/blocked/edit`\n- `privacy/blocked/block-user`\n- `privacy/blocked/block-user/chats`\n- `privacy/blocked/block-user/contacts`\n- `privacy/active-websites`\n- `privacy/active-websites/edit`\n- `privacy/active-websites/disconnect-all`\n- `privacy/passcode`\n- `privacy/passcode/disable`\n- `privacy/passcode/change`\n- `privacy/passcode/auto-lock`\n- `privacy/passcode/face-id`\n- `privacy/passcode/fingerprint`\n- `privacy/2sv`\n- `privacy/2sv/change`\n- `privacy/2sv/disable`\n- `privacy/2sv/change-email`\n- `privacy/passkey`\n- `privacy/passkey/create`\n- `privacy/auto-delete`\n- `privacy/auto-delete/set-custom`\n- `privacy/login-email`\n- `privacy/phone-number`\n- `privacy/phone-number/never`\n- `privacy/phone-number/always`\n- `privacy/last-seen`\n- `privacy/last-seen/never`\n- `privacy/last-seen/always`\n- `privacy/last-seen/hide-read-time`\n- `privacy/profile-photos`\n- `privacy/profile-photos/never`\n- `privacy/profile-photos/always`\n- `privacy/profile-photos/set-public`\n- `privacy/profile-photos/update-public`\n- `privacy/profile-photos/remove-public`\n- `privacy/bio`\n- `privacy/bio/never`\n- `privacy/bio/always`\n- `privacy/gifts`\n- `privacy/gifts/show-icon`\n- `privacy/gifts/never`\n- `privacy/gifts/always`\n- `privacy/gifts/accepted-types`\n- `privacy/birthday`\n- `privacy/birthday/add`\n- `privacy/birthday/never`\n- `privacy/birthday/always`\n- `privacy/saved-music`\n- `privacy/saved-music/never`\n- `privacy/saved-music/always`\n- `privacy/forwards`\n- `privacy/forwards/never`\n- `privacy/forwards/always`\n- `privacy/calls`\n- `privacy/calls/never`\n- `privacy/calls/always`\n- `privacy/calls/p2p`\n- `privacy/calls/p2p/never`\n- `privacy/calls/p2p/always`\n- `privacy/calls/ios-integration`\n- `privacy/voice`\n- `privacy/voice/never`\n- `privacy/voice/always`\n- `privacy/messages`\n- `privacy/messages/set-price`\n- `privacy/messages/exceptions`\n- `privacy/invites`\n- `privacy/invites/never`\n- `privacy/invites/always`\n- `privacy/self-destruct`\n- `privacy/data-settings`\n- `privacy/data-settings/sync-contacts`\n- `privacy/data-settings/delete-synced`\n- `privacy/data-settings/suggest-contacts`\n- `privacy/data-settings/delete-cloud-drafts`\n- `privacy/data-settings/clear-payment-info`\n- `privacy/data-settings/link-previews`\n- `privacy/data-settings/bot-settings`\n- `privacy/data-settings/map-provider`\n- `privacy/archive-and-mute`\n- `privacy-policy`\n- `qr-code`\n- `qr-code/share`\n- `qr-code/scan`\n- `search`\n- `send-gift`\n- `send-gift/self`\n- `stars`\n- `stars/top-up`\n- `stars/stats`\n- `stars/gift`\n- `stars/earn`\n- `themes`\n- `saved-messages`\n- `calls`\n- `calls/all`\n- `calls/missed`\n- `calls/edit`\n- `calls/show-tab`\n- `calls/start-call`\n- `my-profile`\n- `my-profile/posts`\n- `my-profile/posts/all-stories`\n- `my-profile/posts/add-album`\n- `my-profile/gifts`\n- `my-profile/archived-posts`\n\n<!-- end settings paths -->\n\nParameters:\n\n| Name | Optional | Description |\n| --- | :---: | --- |\n| `path` | Optional | Slash-separated identifier of the settings page or subsection to open; if absent, the top-level settings page is opened. Must be one of the values listed above. |"
     },
     {
       "id": "ff9a6d2ad12ddba6",

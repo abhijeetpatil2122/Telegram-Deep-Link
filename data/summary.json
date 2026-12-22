@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T14:54:21.955Z",
+  "fetchedAt": "2026-12-22T20:44:42.858Z",
   "total": 179,
   "verification": {
     "htmlCount": 179,
@@ -279,13 +279,13 @@
       "readyOverlap": 1
     },
     "Settings links": {
-      "htmlOptions": 340,
-      "markdownOptions": 340,
-      "commonOptions": 340,
+      "htmlOptions": 339,
+      "markdownOptions": 339,
+      "commonOptions": 339,
       "optionOverlap": 1,
-      "htmlReady": 341,
-      "markdownReady": 341,
-      "commonReady": 341,
+      "htmlReady": 340,
+      "markdownReady": 340,
+      "commonReady": 340,
       "readyOverlap": 1
     },
     "My stars links": {
@@ -539,6 +539,6 @@
       "readyOverlap": 1
     }
   },
-  "htmlSha256": "828ed5ab9671a1dd282164bd910521680cbd8f1a49c27624f68e760a3076eb18",
-  "markdownSha256": "cc6a6c87f58307ddd05b1237b945ffacc10afe00ef08505cdf3bfc8407e6c8a1"
+  "htmlSha256": "fbd0d9d4ad35fc0eb8740f80a35b3b4b581374b59ab70a3a2c1574b906903c75",
+  "markdownSha256": "e0ddd6eb7a5f971e9c2e84438f362da202f0b1767d2bec939686ba900283d44a"
 }
