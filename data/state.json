@@ -1,18 +1,18 @@
 {
   "initializedAt": "2026-10-31T11:17:43.854Z",
-  "checkedAt": "2026-12-22T20:44:42.939Z",
+  "checkedAt": "2026-12-23T00:48:50.882Z",
   "source": {
     "html": {
       "url": "https://corefork.telegram.org/api/links",
       "finalUrl": "https://corefork.telegram.org/api/links",
-      "sha256": "fbd0d9d4ad35fc0eb8740f80a35b3b4b581374b59ab70a3a2c1574b906903c75",
+      "sha256": "fa8745f0e218e22acfdfbf01f9c69deff73ce2a8d28f0477f80d88d0c34d5659",
       "etag": null,
       "lastModified": null
     },
     "markdown": {
       "url": "https://corefork.telegram.org/api/links.md",
       "finalUrl": "https://corefork.telegram.org/api/links.md",
-      "sha256": "e0ddd6eb7a5f971e9c2e84438f362da202f0b1767d2bec939686ba900283d44a",
+      "sha256": "af478b2ccb1754fe52335407d68a09e0e8c3ab7218b9524fe7dd13b768fa9b8f",
       "etag": null,
       "lastModified": null
     }
@@ -35,6 +35,10 @@
       "template": "https://t.me/path?query"
     },
     {
+      "id": "d605fe0fb4e7f0c4",
+      "template": "https://t.me/sendgrams?startapp=tonconnect-<payload>"
+    },
+    {
       "id": "04a41128dbe27370",
       "template": "t.me/+<hash>"
     },
@@ -47,8 +51,8 @@
       "template": "t.me/+<phone_number>?attach=<bot_username>&startattach=<start_parameter>"
     },
     {
-      "id": "0cb10d48442d2bbe",
-      "template": "t.me/+<phone_number>?text=<draft_text>&profile"
+      "id": "8c192b71a0a4986c",
+      "template": "t.me/+<phone_number>?text=<draft_text>&profile&free=<free_token>"
     },
     {
       "id": "4daed258de9ac4c9",
@@ -139,8 +143,8 @@
       "template": "t.me/<username>?livestream=<invite_hash>"
     },
     {
-      "id": "9883ae11c80259fa",
-      "template": "t.me/<username>?text=<draft_text>&profile"
+      "id": "324354ece8a4f942",
+      "template": "t.me/<username>?text=<draft_text>&profile&free=<free_token>"
     },
     {
       "id": "c5fff412f5f426c2",
@@ -259,6 +263,10 @@
       "template": "t.me/boost/<username>"
     },
     {
+      "id": "22f08c9acea6dec7",
+      "template": "t.me/botinvite/<bot_username>"
+    },
+    {
       "id": "ca24e754b49f659d",
       "template": "t.me/c/<channel>/<id>?single&thread=<thread_id>&comment=<comment>&t=<media_timestamp>&task=<task_id>&option=<option_id>"
     },
@@ -279,8 +287,8 @@
       "template": "t.me/confirmphone?phone=<phone>&hash=<hash>"
     },
     {
-      "id": "0940a939e75f2956",
-      "template": "t.me/contact/<token>"
+      "id": "f987bdf2ace291de",
+      "template": "t.me/contact/<token>?free=<free_token>"
     },
     {
       "id": "32d00ffa49fae1b6",
@@ -325,6 +333,10 @@
     {
       "id": "62cf223c246c01cd",
       "template": "t.me/proxy?server=<server>&port=<port>&secret=<secret>"
+    },
+    {
+      "id": "f5246937818ed86c",
+      "template": "t.me/sendgrams?to=<receiver>&amount=<amount>"
     },
     {
       "id": "adb4361843daa664",
@@ -411,6 +423,10 @@
       "template": "tg://boost?domain=<username>"
     },
     {
+      "id": "429d0b733bb54f1c",
+      "template": "tg://botinvite?username=<bot_username>"
+    },
+    {
       "id": "ccb867480b7e4a85",
       "template": "tg://call?slug=<slug>"
     },
@@ -431,8 +447,8 @@
       "template": "tg://confirmphone?phone=<phone>&hash=<hash>"
     },
     {
-      "id": "061f1873e7380c8b",
-      "template": "tg://contact?token=<token>"
+      "id": "44d5f6e50d36d2de",
+      "template": "tg://contact?token=<token>&free=<free_token>"
     },
     {
       "id": "be0fb4501b3599e9",
@@ -631,8 +647,8 @@
       "template": "tg://resolve?domain=<username>&story=live"
     },
     {
-      "id": "7e8d8818327ace29",
-      "template": "tg://resolve?domain=<username>&text=<draft_text>&profile"
+      "id": "8cc1b1d2f6dfadeb",
+      "template": "tg://resolve?domain=<username>&text=<draft_text>&profile&free=<free_token>"
     },
     {
       "id": "bb64306381d348c6",
@@ -655,6 +671,10 @@
       "template": "tg://resolve?domain=oauth&startapp=<token>"
     },
     {
+      "id": "2e263c8590fae4ef",
+      "template": "tg://resolve?domain=sendgrams&startapp=tonconnect-<payload>"
+    },
+    {
       "id": "389dd26d940ef81a",
       "template": "tg://resolve?domain=telegrampassport&params"
     },
@@ -667,8 +687,20 @@
       "template": "tg://resolve?phone=<phone_number>&attach=<bot_username>&startattach=<start_parameter>"
     },
     {
-      "id": "9688eb4b8672ceb3",
-      "template": "tg://resolve?phone=<phone_number>&text=<draft_text>&profile"
+      "id": "e36b02bd95df3aa4",
+      "template": "tg://resolve?phone=<phone_number>&text=<draft_text>&profile&free=<free_token>"
+    },
+    {
+      "id": "d84fd227dba15c4b",
+      "template": "tg://sendgrams?startapp=tonconnect-<payload>"
+    },
+    {
+      "id": "d6a0274294ceea2f",
+      "template": "tg://sendgrams?to=<receiver>&amount=<amount>"
+    },
+    {
+      "id": "d24f891eaee795ca",
+      "template": "tg://sendgrams?v=2&id=<id>&r=<r>&ret=<ret>&trace_id=<trace_id>&e=<e>"
     },
     {
       "id": "62fff54ac600a1f7",
@@ -737,7 +769,38 @@
   ],
   "pending": [],
   "posted": [],
-  "removedHistory": [],
+  "removedHistory": [
+    {
+      "id": "0cb10d48442d2bbe",
+      "template": "t.me/+<phone_number>?text=<draft_text>&profile",
+      "removedAt": "2026-12-23T00:48:50.882Z"
+    },
+    {
+      "id": "9883ae11c80259fa",
+      "template": "t.me/<username>?text=<draft_text>&profile",
+      "removedAt": "2026-12-23T00:48:50.882Z"
+    },
+    {
+      "id": "0940a939e75f2956",
+      "template": "t.me/contact/<token>",
+      "removedAt": "2026-12-23T00:48:50.882Z"
+    },
+    {
+      "id": "061f1873e7380c8b",
+      "template": "tg://contact?token=<token>",
+      "removedAt": "2026-12-23T00:48:50.882Z"
+    },
+    {
+      "id": "7e8d8818327ace29",
+      "template": "tg://resolve?domain=<username>&text=<draft_text>&profile",
+      "removedAt": "2026-12-23T00:48:50.882Z"
+    },
+    {
+      "id": "9688eb4b8672ceb3",
+      "template": "tg://resolve?phone=<phone_number>&text=<draft_text>&profile",
+      "removedAt": "2026-12-23T00:48:50.882Z"
+    }
+  ],
   "testMessage": {
     "messageId": 481,
     "chatId": 1314643983
@@ -778,17 +841,18 @@
     "63657dc62bb98f9e": {
       "title": "Public username links",
       "templates": [
-        "t.me/<username>?text=<draft_text>&profile",
-        "tg://resolve?domain=<username>&text=<draft_text>&profile"
+        "t.me/<username>?text=<draft_text>&profile&free=<free_token>",
+        "tg://resolve?domain=<username>&text=<draft_text>&profile&free=<free_token>"
       ],
       "options": [],
       "ready": [],
       "parameters": [
         "{\"name\":\"draft_text\",\"requirement\":\"Optional\",\"description\":\"UTF-8 text to pre-enter into the text input bar, if the user can write in the chat.\",\"values\":[]}",
+        "{\"name\":\"free_token\",\"requirement\":\"Optional\",\"description\":\"Token that allows the current user to write to the destination user without paying for messages , to import using contacts.importNoPaidMessagesToken, see here for the full flow.\",\"values\":[]}",
         "{\"name\":\"profile\",\"requirement\":\"Optional\",\"description\":\"If set, clicking on this link should open the destination peer's profile page, not the chat view.\",\"values\":[]}",
         "{\"name\":\"username\",\"requirement\":\"Required\",\"description\":\"Username to check or import\",\"values\":[]}"
       ],
-      "documentation": "Used to link to public users, groups and channels, see [here for more info on how to handle them&nbsp;&raquo;](/api/invites.md#public-usernames).  \n\n`t.me` syntax:\n```\nt.me/<username>?text=<draft_text>&profile\n```\n\n`tg:` syntax:\n```\ntg://resolve?domain=<username>&text=<draft_text>&profile\n```\n\nParameters:\n\n| Name | Optional | Description |\n| --- | :---: | --- |\n| `username` | Required | Username to [check or import&nbsp;&raquo;](/api/invites.md#public-usernames) |\n| `draft_text` | Optional | UTF-8 text to pre-enter into the text input bar, if the user can write in the chat. \\\nBefore insertion: \\\n- Validate that the text is valid UTF-8. \\\n- If the text starts with a `@`, prepend a whitespace to it (to avoid triggering an [inline query](/api/bots/inline.md)). \\\n- Trim the text to [message_length_max](/constructor/config.md) UTF-8 codepoints. |\n| `profile` | Optional | If set, clicking on this link should open the destination peer's profile page, not the chat view. |\n\nNote that [message links](#message-links) and [monoforum links](#monoforum-links) have the same or similar syntax, with extra parameters."
+      "documentation": "Used to link to public users, groups and channels, see [here for more info on how to handle them&nbsp;&raquo;](/api/invites.md#public-usernames).  \n\n`t.me` syntax:\n```\nt.me/<username>?text=<draft_text>&profile&free=<free_token>\n```\n\n`tg:` syntax:\n```\ntg://resolve?domain=<username>&text=<draft_text>&profile&free=<free_token>\n```\n\nParameters:\n\n| Name | Optional | Description |\n| --- | :---: | --- |\n| `username` | Required | Username to [check or import&nbsp;&raquo;](/api/invites.md#public-usernames) |\n| `draft_text` | Optional | UTF-8 text to pre-enter into the text input bar, if the user can write in the chat. \\\nBefore insertion: \\\n- Validate that the text is valid UTF-8. \\\n- If the text starts with a `@`, prepend a whitespace to it (to avoid triggering an [inline query](/api/bots/inline.md)). \\\n- Trim the text to [message_length_limit_default &raquo;](/api/config.md#message-length-limit-default) (or [message_length_limit_premium &raquo;](/api/config.md#message-length-limit-premium) for Premium users) UTF-8 codepoints. |\n| `profile` | Optional | If set, clicking on this link should open the destination peer's profile page, not the chat view. |\n| `free_token` | Optional | Token that allows the current user to write to the destination user without [paying for messages &raquo;](/api/paid-messages.md), to import using [contacts.importNoPaidMessagesToken](/method/contacts.importNoPaidMessagesToken.md), see [here &raquo;](/api/paid-messages.md#free-message-links) for the full flow. |\n\nNote that [message links](#message-links) and [monoforum links](#monoforum-links) have the same or similar syntax, with extra parameters."
     },
     "5a813223f4b17694": {
       "title": "Monoforum links",
@@ -807,30 +871,32 @@
     "0cc8bd184dbc8b62": {
       "title": "Temporary profile links",
       "templates": [
-        "t.me/contact/<token>",
-        "tg://contact?token=<token>"
+        "t.me/contact/<token>?free=<free_token>",
+        "tg://contact?token=<token>&free=<free_token>"
       ],
       "options": [],
       "ready": [],
       "parameters": [
+        "{\"name\":\"free_token\",\"requirement\":\"Optional\",\"description\":\"Token that allows the current user to write to the destination user without paying for messages , to import using contacts.importNoPaidMessagesToken, see here for the full flow.\",\"values\":[]}",
         "{\"name\":\"token\",\"requirement\":\"Required\",\"description\":\"Profile token to import using contacts.importContactToken, will return user information.\",\"values\":[]}"
       ],
-      "documentation": "Used to link to user profiles, generated using [contacts.exportContactToken](/method/contacts.exportContactToken.md).  \nThese links can be generated even for profiles that don't have a username, and they have an expiration date, specified by the `expires` field of the [exportedContactToken](/constructor/exportedContactToken.md) constructor returned by [contacts.exportContactToken](/method/contacts.exportContactToken.md).  \n\n`t.me` syntax:\n```\nt.me/contact/<token>\n```\n\n`tg:` syntax:\n```\ntg://contact?token=<token>\n```\n\nParameters:\n\n| Name | Optional | Description |\n| --- | :---: | --- |\n| `token` | Required | Profile token to import using [contacts.importContactToken](/method/contacts.importContactToken.md), will return user information. |"
+      "documentation": "Used to link to user profiles, generated using [contacts.exportContactToken](/method/contacts.exportContactToken.md).  \nThese links can be generated even for profiles that don't have a username, and they have an expiration date, specified by the `expires` field of the [exportedContactToken](/constructor/exportedContactToken.md) constructor returned by [contacts.exportContactToken](/method/contacts.exportContactToken.md).  \n\n`t.me` syntax:\n```\nt.me/contact/<token>?free=<free_token>\n```\n\n`tg:` syntax:\n```\ntg://contact?token=<token>&free=<free_token>\n```\n\nParameters:\n\n| Name | Optional | Description |\n| --- | :---: | --- |\n| `token` | Required | Profile token to import using [contacts.importContactToken](/method/contacts.importContactToken.md), will return user information. |\n| `free_token` | Optional | Token that allows the current user to write to the destination user without [paying for messages &raquo;](/api/paid-messages.md), to import using [contacts.importNoPaidMessagesToken](/method/contacts.importNoPaidMessagesToken.md), see [here &raquo;](/api/paid-messages.md#free-message-links) for the full flow. |"
     },
     "3e7a939e96c40090": {
       "title": "Phone number links",
       "templates": [
-        "t.me/+<phone_number>?text=<draft_text>&profile",
-        "tg://resolve?phone=<phone_number>&text=<draft_text>&profile"
+        "t.me/+<phone_number>?text=<draft_text>&profile&free=<free_token>",
+        "tg://resolve?phone=<phone_number>&text=<draft_text>&profile&free=<free_token>"
       ],
       "options": [],
       "ready": [],
       "parameters": [
         "{\"name\":\"draft_text\",\"requirement\":\"Optional\",\"description\":\"UTF-8 text to pre-enter into the text input bar, if the user can write in the chat.\",\"values\":[]}",
+        "{\"name\":\"free_token\",\"requirement\":\"Optional\",\"description\":\"Token that allows the current user to write to the destination user without paying for messages , to import using contacts.importNoPaidMessagesToken, see here for the full flow.\",\"values\":[]}",
         "{\"name\":\"phone_number\",\"requirement\":\"Required\",\"description\":\"Phone number to resolve using contacts.resolvePhone\",\"values\":[]}",
         "{\"name\":\"profile\",\"requirement\":\"Optional\",\"description\":\"If set, clicking on this link should open the user's profile page, not the chat with them.\",\"values\":[]}"
       ],
-      "documentation": "Used to link to public and private users by their phone number.  \n\n`t.me` syntax:\n```\nt.me/+<phone_number>?text=<draft_text>&profile\n```\n\n`tg:` syntax:\n```\ntg://resolve?phone=<phone_number>&text=<draft_text>&profile\n```\n\nParameters:\n\n| Name | Optional | Description |\n| --- | :---: | --- |\n| `phone_number` | Required | Phone number to resolve using [contacts.resolvePhone](/method/contacts.resolvePhone.md) |\n| `draft_text` | Optional | UTF-8 text to pre-enter into the text input bar, if the user can write in the chat. \\\nBefore insertion: \\\n- Validate that the text is valid UTF-8. \\\n- If the text starts with a `@`, prepend a whitespace to it (to avoid triggering an [inline query](/api/bots/inline.md)). \\\n- Trim the text to [message_length_max](/constructor/config.md) UTF-8 codepoints. |\n| `profile` | Optional | If set, clicking on this link should open the user's profile page, not the chat with them. |\n\nNote that [chat invite links](#message-links) have the same syntax, but `<phone_number>` won't be a valid phone number."
+      "documentation": "Used to link to public and private users by their phone number.  \n\n`t.me` syntax:\n```\nt.me/+<phone_number>?text=<draft_text>&profile&free=<free_token>\n```\n\n`tg:` syntax:\n```\ntg://resolve?phone=<phone_number>&text=<draft_text>&profile&free=<free_token>\n```\n\nParameters:\n\n| Name | Optional | Description |\n| --- | :---: | --- |\n| `phone_number` | Required | Phone number to resolve using [contacts.resolvePhone](/method/contacts.resolvePhone.md) |\n| `draft_text` | Optional | UTF-8 text to pre-enter into the text input bar, if the user can write in the chat. \\\nBefore insertion: \\\n- Validate that the text is valid UTF-8. \\\n- If the text starts with a `@`, prepend a whitespace to it (to avoid triggering an [inline query](/api/bots/inline.md)). \\\n- Trim the text to [message_length_limit_default &raquo;](/api/config.md#message-length-limit-default) (or [message_length_limit_premium &raquo;](/api/config.md#message-length-limit-premium) for Premium users) UTF-8 codepoints. |\n| `profile` | Optional | If set, clicking on this link should open the user's profile page, not the chat with them. |\n| `free_token` | Optional | Token that allows the current user to write to the destination user without [paying for messages &raquo;](/api/paid-messages.md), to import using [contacts.importNoPaidMessagesToken](/method/contacts.importNoPaidMessagesToken.md), see [here &raquo;](/api/paid-messages.md#free-message-links) for the full flow. |\n\nNote that [chat invite links](#message-links) have the same syntax, but `<phone_number>` won't be a valid phone number."
     },
     "a2bbd670ee55995c": {
       "title": "Chat invite links",
@@ -1048,6 +1114,19 @@
       ],
       "documentation": "Used to request creation of a new [managed bot &raquo;](/api/bots/managed-bots.md).  \n\nHandle this link by starting the [managed bot creation flow &raquo;](/api/bots/managed-bots.md#creating-a-managed-bot), additionally setting the `via_deeplink` flag when finally invoking [bots.createBot](/method/bots.createBot.md).  \n\n`t.me` syntax:\n```\nt.me/newbot/<manager_bot_username>/<suggested_bot_username>?name=<suggested_bot_name>\nt.me/newbot/<manager_bot_username>?name=<suggested_bot_name>\n```\n\n`tg:` syntax:\n```\ntg://newbot?manager=<manager_bot_username>&username=<suggested_bot_username>&name=<suggested_bot_name>\n```\n\nParameters:\n\n| Name | Optional | Description |\n| --- | :---: | --- |\n| `manager_bot_username` | Required | Username of the manager bot, passed to [bots.createBot](/method/bots.createBot.md).`manager_id`. \\\nBefore using this value, resolve it and make sure that it's associated to a manager bot (i.e. the resolved [user](/constructor/user.md) must have the `bot_can_manage_bots` flag set). |\n| `suggested_bot_username` | Optional | Suggested username for the managed bot that will be created, passed to [bots.createBot](/method/bots.createBot.md).`username`. \\\nIf non-empty, and the passed value does **not** end in `bot`, append `bot` to the value before recommending it to the user. \\\nCan be empty, in which case the user must choose a username before invoking [bots.createBot](/method/bots.createBot.md). |\n| `suggested_bot_name` | Optional | Suggested name for the managed bot that will be created, passed to [bots.createBot](/method/bots.createBot.md).`name`. \\\nCan be empty, in which case the user must choose a name before invoking [bots.createBot](/method/bots.createBot.md). |"
     },
+    "21a9abd90b087745": {
+      "title": "Bot invite links",
+      "templates": [
+        "t.me/botinvite/<bot_username>",
+        "tg://botinvite?username=<bot_username>"
+      ],
+      "options": [],
+      "ready": [],
+      "parameters": [
+        "{\"name\":\"bot_username\",\"requirement\":\"Required\",\"description\":\"Username of the bot\",\"values\":[]}"
+      ],
+      "documentation": "Used by the owner of a bot to [invite users to it&nbsp;&raquo;](/api/bots/invites.md).  \n\nResolve the specified username: if it is associated to a bot owned by the current user (i.e. the resolved [user](/constructor/user.md) has the `bot_can_edit` flag set), prompt the user to select up to 10 users, and then [invite them&nbsp;&raquo;](/api/bots/invites.md#inviting-users); otherwise, show an error.  \n\n`t.me` syntax:\n```\nt.me/botinvite/<bot_username>\n```\n\n`tg:` syntax:\n```\ntg://botinvite?username=<bot_username>\n```\n\nParameters:\n\n| Name | Optional | Description |\n| --- | :---: | --- |\n| `bot_username` | Required | Username of the bot |"
+    },
     "ca4264faf5970fc6": {
       "title": "Boost links",
       "templates": [
@@ -1079,6 +1158,27 @@
         "{\"name\":\"token\",\"requirement\":\"Required\",\"description\":\"OAuth token, must be non-empty.\",\"values\":[]}"
       ],
       "documentation": "Used to authorize an incoming [OAuth Telegram login request &raquo;](/api/url-authorization.md#oauth-authorization).  \n\nNote that while the `token` must still be validated individually (it must be non-empty), the **entire deep link**, not just the `token` parameter, needs to be passed **verbatim** to [messages.requestUrlAuth](/method/messages.requestUrlAuth.md) as specified [here &raquo;](/api/url-authorization.md#oauth-authorization).   \n\n**Important**: only handle this deep link if the request to open it comes from outside the app; do **not** handle it if it was clicked inside of the app, for example in messages, [buttons](/api/bots/buttons.md), the built-in browser and [mini apps](/api/bots/webapps.md), etc.  \n\nNote that mini apps can still use OAuth login but [in a slightly different manner &raquo;](/api/url-authorization.md#oauth-authorization-for-mini-apps).  \n\n`t.me` syntax:\n\n```\nhttps://t.me/oauth?startapp=<token>\n```\n\n`tg:` syntax:\n\n```\ntg://oauth?token=<token>\ntg://resolve?domain=oauth&startapp=<token>\n```\n\nParameters:\n\n| Name | Optional | Description |\n| --- | :---: | --- |\n| `token` | Required | OAuth token, must be non-empty. |"
+    },
+    "33408631fe167038": {
+      "title": "TON Connect links",
+      "templates": [
+        "https://t.me/sendgrams?startapp=tonconnect-<payload>",
+        "tg://resolve?domain=sendgrams&startapp=tonconnect-<payload>",
+        "tg://sendgrams?startapp=tonconnect-<payload>",
+        "tg://sendgrams?v=2&id=<id>&r=<r>&ret=<ret>&trace_id=<trace_id>&e=<e>"
+      ],
+      "options": [],
+      "ready": [],
+      "parameters": [
+        "{\"name\":\"e\",\"requirement\":\"Optional\",\"description\":\"A base64url-encoded JSON request embedded in the link by the dApp.\",\"values\":[]}",
+        "{\"name\":\"id\",\"requirement\":\"Required\",\"description\":\"Client ID of the dApp: a hex-encoded 32-byte X25519 public key.\",\"values\":[]}",
+        "{\"name\":\"payload\",\"requirement\":\"Required for startapp links\",\"description\":\"The query string of the tc: syntax, encoded as specified below.\",\"values\":[]}",
+        "{\"name\":\"r\",\"requirement\":\"Optional\",\"description\":\"JSON-serialized and URL-encoded connection request, containing the URL of the manifest of the dApp (manifestUrl) and the requested items: ton_addr (always present) and ton_proof.\",\"values\":[]}",
+        "{\"name\":\"ret\",\"requirement\":\"Optional\",\"description\":\"What to do after the user accepts or rejects the connection: back (default) to return to the app that opened the link, none to do nothing, or a URL to open.\",\"values\":[]}",
+        "{\"name\":\"trace_id\",\"requirement\":\"Optional\",\"description\":\"Identifier used to trace the request, to pass to the trace_id parameter of wallet.tonConnectSubmitConnectResult.\",\"values\":[]}",
+        "{\"name\":\"v\",\"requirement\":\"Required\",\"description\":\"Version of the TON Connect protocol, currently 2.\",\"values\":[]}"
+      ],
+      "documentation": "Used by TON dApps to connect to the built-in [wallet &raquo;](/api/wallet.md) using TON Connect, see [here &raquo;](/api/ton-connect.md) for more info.  \n\n`t.me` syntax:\n\n```\nhttps://t.me/sendgrams?startapp=tonconnect-<payload>\n```\n\n`tg:` syntax:\n\n```\ntg://sendgrams?startapp=tonconnect-<payload>\ntg://resolve?domain=sendgrams&startapp=tonconnect-<payload>\ntg://sendgrams?v=2&id=<id>&r=<r>&ret=<ret>&trace_id=<trace_id>&e=<e>\n```\n\n`tc:` syntax:\n\n```\ntc://?v=2&id=<id>&r=<r>&ret=<ret>&trace_id=<trace_id>&e=<e>\n```\n\nParameters:\n\n| Name | Optional | Description |\n| --- | :---: | --- |\n| `payload` | Required for `startapp` links | The query string of the `tc:` syntax, encoded as specified below. |\n| `v` | Required | Version of the TON Connect protocol, currently `2`. |\n| `id` | Required | [Client ID &raquo;](/api/ton-connect.md#session-keys) of the dApp: a hex-encoded 32-byte X25519 public key. |\n| `r` | Optional | JSON-serialized and URL-encoded connection request, containing the URL of the manifest of the dApp (`manifestUrl`) and the requested `items`: `ton_addr` (always present) and `ton_proof`. |\n| `ret` | Optional | What to do after the user accepts or rejects the connection: `back` (default) to return to the app that opened the link, `none` to do nothing, or a URL to open. |\n| `trace_id` | Optional | Identifier used to trace the request, to pass to the `trace_id` parameter of [wallet.tonConnectSubmitConnectResult](/method/wallet.tonConnectSubmitConnectResult.md). |\n| `e` | Optional | A base64url-encoded JSON request embedded in the link by the dApp. |\n\nIf `r` is present, [create a session &raquo;](/api/ton-connect.md#creating-a-session). Otherwise, show the [pending requests &raquo;](/api/ton-connect.md#receiving-requests) of the already connected dApp specified in `id`.  \n\nTo decode `payload`, apply the following replacements in the specified order, then parse the result as a URL-encoded query string:  \n\n1. `--` => `%`\n2. `__` => `=`\n3. `-` => `&`"
     },
     "1241936d4dd3aad6": {
       "title": "Proxy links",
@@ -1221,7 +1321,7 @@
         "{\"name\":\"bot_username\",\"requirement\":\"Required\",\"description\":\"Bot username\",\"values\":[]}",
         "{\"name\":\"parameter\",\"requirement\":\"Optional for group links, absent in channel links\",\"description\":\"Start parameter, only for group links, up to 64 base64url characters:\",\"values\":[]}"
       ],
-      "documentation": "Used to add bots to groups or channels.  \nFirst of all, check that the `<bot_username>` indeed links to a bot.  \nThen, for group links:\n* If the `admin` parameter is not provided:\n  * Bring up a dialog selection of groups where the user can add members\n  * Add the bot to the group\n  * If a `parameter` is provided, invoke [messages.startBot](/method/messages.startBot.md) with the appropriate `parameter`\n* If the `admin` parameter is provided:\n  * Bring up a dialog selection of groups where the user can add/edit admins\n  * If the bot is already an admin of the group, combine existing admin rights with the admin rights in `admin`\n  * Add the bot as admin/modify admin permissions to the new rights\n  * If a `parameter` is provided, invoke [messages.startBot](/method/messages.startBot.md) with the appropriate `parameter`\n\nFor channel links:\n  * Bring up a dialog selection of channels where the user can add/edit admins\n  * If the bot is already an admin of the channel, combine existing admin rights with the admin rights in `admin`\n  * Add the bot as admin/modify admin permissions to the new rights\n\n`t.me` syntax (groups):\n```\nt.me/<bot_username>?startgroup=<parameter>&admin=<permissions>\nt.me/<bot_username>?startgroup&admin=<permissions>\n```\n\n`tg:` syntax (groups):\n```\ntg://resolve?domain=<bot_username>&startgroup=<parameter>&admin=<permissions>\ntg://resolve?domain=<bot_username>&startgroup&admin=<permissions>\n```\n\n`t.me` syntax (channels):\n```\nt.me/<bot_username>?startchannel&admin=<permissions>\n```\n\n`tg:` syntax (channels):\n```\ntg://resolve?domain=<bot_username>&startchannel&admin=<permissions>\n```\n\nParameters:\n\n| Name | Optional | Description |\n| --- | :---: | --- |\n| `bot_username` | Required | Bot username |\n| `parameter` | Optional for group links, absent in channel links | Start parameter, only for group links, up to 64 base64url characters: if provided and the `bot_username` is indeed a bot, [messages.startBot](/method/messages.startBot.md) with the appropriate `parameter` should be invoked after adding the bot to the group.  |\n| `admin` | Optional for group links, required for channel links | A combination of the following identifiers separated by `+`, each corresponding to the appropriate flag in the [chatAdminRights&nbsp;&raquo;](/constructor/chatAdminRights.md) constructor: \\\n- `change_info` - [chatAdminRights.change_info](/constructor/chatAdminRights.md) \\\n- `post_messages` - [chatAdminRights.post_messages](/constructor/chatAdminRights.md) \\\n- `edit_messages` - [chatAdminRights.edit_messages](/constructor/chatAdminRights.md) \\\n- `delete_messages` - [chatAdminRights.delete_messages](/constructor/chatAdminRights.md) \\\n- `restrict_members` - [chatAdminRights.ban_users](/constructor/chatAdminRights.md) \\\n- `invite_users` - [chatAdminRights.invite_users](/constructor/chatAdminRights.md) \\\n- `pin_messages` - [chatAdminRights.pin_messages](/constructor/chatAdminRights.md) \\\n- `manage_topics` - [chatAdminRights.manage_topics](/constructor/chatAdminRights.md) \\\n- `promote_members` - [chatAdminRights.add_admins](/constructor/chatAdminRights.md) \\\n- `manage_video_chats` - [chatAdminRights.manage_call](/constructor/chatAdminRights.md) \\\n- `anonymous` - [chatAdminRights.anonymous](/constructor/chatAdminRights.md) \\\n- `manage_chat` - [chatAdminRights.other](/constructor/chatAdminRights.md) \\\n- `post_stories` - [chatAdminRights.post_stories](/constructor/chatAdminRights.md) \\\n- `edit_stories` - [chatAdminRights.edit_stories](/constructor/chatAdminRights.md) \\\n- `delete_stories` - [chatAdminRights.delete_stories](/constructor/chatAdminRights.md) \\\n- `manage_direct_messages` - [chatAdminRights.manage_direct_messages](/constructor/chatAdminRights.md) \\\n- `manage_tags` - [chatAdminRights.manage_ranks](/constructor/chatAdminRights.md) |"
+      "documentation": "Used to add bots to groups or channels.  \nFirst of all, check that the `<bot_username>` indeed links to a bot.  \nThen, for group links:\n* If the `admin` parameter is not provided:\n  * Bring up a dialog selection of groups where the user can add members\n  * Add the bot to the group\n  * If a `parameter` is provided, invoke [messages.startBot](/method/messages.startBot.md) with the appropriate `parameter`\n* If the `admin` parameter is provided:\n  * Bring up a dialog selection of groups where the user can add/edit admins\n  * If the bot is already an admin of the group, combine existing admin rights with the admin rights in `admin`\n  * Add the bot as admin/modify admin permissions to the new rights\n  * If a `parameter` is provided, invoke [messages.startBot](/method/messages.startBot.md) with the appropriate `parameter`\n\nFor channel links:\n  * Bring up a dialog selection of channels where the user can add/edit admins\n  * If the bot is already an admin of the channel, combine existing admin rights with the admin rights in `admin`\n  * Add the bot as admin/modify admin permissions to the new rights\n\n`t.me` syntax (groups):\n```\nt.me/<bot_username>?startgroup=<parameter>&admin=<permissions>\nt.me/<bot_username>?startgroup&admin=<permissions>\n```\n\n`tg:` syntax (groups):\n```\ntg://resolve?domain=<bot_username>&startgroup=<parameter>&admin=<permissions>\ntg://resolve?domain=<bot_username>&startgroup&admin=<permissions>\n```\n\n`t.me` syntax (channels):\n```\nt.me/<bot_username>?startchannel&admin=<permissions>\n```\n\n`tg:` syntax (channels):\n```\ntg://resolve?domain=<bot_username>&startchannel&admin=<permissions>\n```\n\nParameters:\n\n| Name | Optional | Description |\n| --- | :---: | --- |\n| `bot_username` | Required | Bot username |\n| `parameter` | Optional for group links, absent in channel links | Start parameter, only for group links, up to 64 base64url characters: if provided and the `bot_username` is indeed a bot, [messages.startBot](/method/messages.startBot.md) with the appropriate `parameter` should be invoked after adding the bot to the group.  |\n| `admin` | Optional for group links, required for channel links | A combination of the following identifiers separated by `+`, each corresponding to the appropriate flag in the [chatAdminRights&nbsp;&raquo;](/constructor/chatAdminRights.md) constructor: \\\n- `change_info` - [chatAdminRights.change_info](/constructor/chatAdminRights.md) \\\n- `post_messages` - [chatAdminRights.post_messages](/constructor/chatAdminRights.md) \\\n- `edit_messages` - [chatAdminRights.edit_messages](/constructor/chatAdminRights.md) \\\n- `delete_messages` - [chatAdminRights.delete_messages](/constructor/chatAdminRights.md) \\\n- `restrict_members` - [chatAdminRights.ban_users](/constructor/chatAdminRights.md) \\\n- `invite_users` - [chatAdminRights.invite_users](/constructor/chatAdminRights.md) \\\n- `pin_messages` - [chatAdminRights.pin_messages](/constructor/chatAdminRights.md) \\\n- `manage_topics` - [chatAdminRights.manage_topics](/constructor/chatAdminRights.md) \\\n- `promote_members` - [chatAdminRights.add_admins](/constructor/chatAdminRights.md) \\\n- `manage_video_chats` - [chatAdminRights.manage_call](/constructor/chatAdminRights.md) \\\n- `anonymous` - [chatAdminRights.anonymous](/constructor/chatAdminRights.md) \\\n- `manage_chat` - [chatAdminRights.other](/constructor/chatAdminRights.md) \\\n- `post_stories` - [chatAdminRights.post_stories](/constructor/chatAdminRights.md) \\\n- `edit_stories` - [chatAdminRights.edit_stories](/constructor/chatAdminRights.md) \\\n- `delete_stories` - [chatAdminRights.delete_stories](/constructor/chatAdminRights.md) \\\n- `manage_direct_messages` - [chatAdminRights.manage_direct_messages](/constructor/chatAdminRights.md) \\\n- `manage_tags` - [chatAdminRights.manage_ranks](/constructor/chatAdminRights.md) \\\n- `manage_welcome_messages` or `send_welcome_messages` - [chatAdminRights.manage_welcome_messages](/constructor/chatAdminRights.md) |"
     },
     "6ca5cab77e702c78": {
       "title": "Game links",
@@ -1959,6 +2059,20 @@
       "parameters": [],
       "documentation": "Used to bring the user to the TON balance page, containing the topup button, the TON transaction history and statistics.  \nThis is equivalent to the `ton` [settings link](#settings-links) (`tg://settings/ton`).  \n\n`tg:` syntax:\n```\ntg://ton\n```"
     },
+    "e417f67457c77112": {
+      "title": "Gram transfer links",
+      "templates": [
+        "t.me/sendgrams?to=<receiver>&amount=<amount>",
+        "tg://sendgrams?to=<receiver>&amount=<amount>"
+      ],
+      "options": [],
+      "ready": [],
+      "parameters": [
+        "{\"name\":\"amount\",\"requirement\":\"Optional\",\"description\":\"Amount to prefill, in Grams, as a decimal number with up to 9 fractional digits, separated by a ..\",\"values\":[]}",
+        "{\"name\":\"receiver\",\"requirement\":\"Optional\",\"description\":\"Recipient of the transfer: either @ followed by the username of a user, or a TON address in the user-friendly, URL-safe base64 form.\",\"values\":[]}"
+      ],
+      "documentation": "Used to open the built-in [wallet &raquo;](/api/wallet.md), to send Grams to a user or to a TON address.  \n\n`t.me` syntax:\n```\nt.me/sendgrams?to=<receiver>&amount=<amount>\n```\n\n`tg:` syntax:\n```\ntg://sendgrams?to=<receiver>&amount=<amount>\n```\n\nParameters:\n\n| Name | Optional | Description |\n| --- | :---: | --- |\n| `receiver` | Optional | Recipient of the transfer: either `@` followed by the username of a user, or a TON address in the user-friendly, URL-safe base64 form. If the user has no wallet, one must be [created &raquo;](/api/wallet.md#wallet-addresses-of-other-users). |\n| `amount` | Optional | Amount to prefill, in Grams, as a decimal number with up to 9 fractional digits, separated by a `.`. Can only be used if `receiver` is specified. |\n\nClients must not send the transfer without a confirmation from the user, see [here &raquo;](/api/wallet.md#transfers) for more info on how to send it."
+    },
     "aa5af4084f3746bb": {
       "title": "Contacts links",
       "templates": [
@@ -2278,7 +2392,7 @@
       "parameters": [
         "{\"name\":\"id\",\"requirement\":\"Required\",\"description\":\"User ID\",\"values\":[]}"
       ],
-      "documentation": "ID links are merely an abstraction offered by the [bot API](/bots/api.md) to simplify construction of [inputMessageEntityMentionName](/constructor/inputMessageEntityMentionName.md) and [inputKeyboardButtonUserProfile](/constructor/inputKeyboardButtonUserProfile.md) constructors, and should be ignored by normal clients.  \n\n`tg:` syntax:\n```\ntg://user?id=<id>\n```\n\nParameters:\n\n| Name | Optional | Description |\n| --- | :---: | --- |\n| `id` | Required | User ID |"
+      "documentation": "ID links are merely an abstraction offered by the [bot API &raquo;](/bots/api.md) to simplify construction of [inputMessageEntityMentionName](/constructor/inputMessageEntityMentionName.md) and [inputInlineButtonTypeUserProfile](/constructor/inputInlineButtonTypeUserProfile.md) constructors, and should be ignored by normal clients.  \n\n`tg:` syntax:\n```\ntg://user?id=<id>\n```\n\nParameters:\n\n| Name | Optional | Description |\n| --- | :---: | --- |\n| `id` | Required | User ID |"
     },
     "4030f0c0b99ba5e1": {
       "title": "Emoji links",
@@ -2307,12 +2421,12 @@
     }
   },
   "lastDelivery": {
-    "family": "Timestamp links",
+    "family": "Phone number links",
     "messageIds": [
-      988
+      1524
     ],
     "chatId": 1314643983,
-    "deliveredAt": "2026-11-01T05:33:02.633Z"
+    "deliveredAt": "2026-12-23T00:48:50.880Z"
   },
   "richCatalogueFamilies": [
     "2b7ef5807bb419d3",
@@ -2367,15 +2481,18 @@
     "44574c4ba2ea74ad",
     "a56145270ce6b3be",
     "4030f0c0b99ba5e1",
-    "323748f86a762247"
+    "323748f86a762247",
+    "21a9abd90b087745",
+    "33408631fe167038",
+    "e417f67457c77112"
   ],
   "lastRichCatalogueDelivery": {
-    "family": "Timestamp links",
+    "family": "Gram transfer links",
     "messageIds": [
-      1518
+      1521
     ],
     "chatId": 1314643983,
-    "deliveredAt": "2026-11-01T12:50:41.292Z"
+    "deliveredAt": "2026-12-23T00:48:46.254Z"
   },
   "richCatalogueVersion": 18,
   "readyCatalogueFamilies": [

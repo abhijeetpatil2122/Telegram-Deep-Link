@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-22T20:44:42.858Z",
-  "total": 179,
+  "fetchedAt": "2026-12-23T00:48:40.643Z",
+  "total": 187,
   "verification": {
-    "htmlCount": 179,
-    "markdownCount": 179,
-    "commonCount": 179,
+    "htmlCount": 187,
+    "markdownCount": 187,
+    "commonCount": 187,
     "overlap": 1
   },
   "familyVerification": {
@@ -188,6 +188,16 @@
       "commonReady": 0,
       "readyOverlap": 1
     },
+    "Bot invite links": {
+      "htmlOptions": 0,
+      "markdownOptions": 0,
+      "commonOptions": 0,
+      "optionOverlap": 1,
+      "htmlReady": 0,
+      "markdownReady": 0,
+      "commonReady": 0,
+      "readyOverlap": 1
+    },
     "Boost links": {
       "htmlOptions": 0,
       "markdownOptions": 0,
@@ -199,6 +209,16 @@
       "readyOverlap": 1
     },
     "OAuth links": {
+      "htmlOptions": 0,
+      "markdownOptions": 0,
+      "commonOptions": 0,
+      "optionOverlap": 1,
+      "htmlReady": 0,
+      "markdownReady": 0,
+      "commonReady": 0,
+      "readyOverlap": 1
+    },
+    "TON Connect links": {
       "htmlOptions": 0,
       "markdownOptions": 0,
       "commonOptions": 0,
@@ -306,6 +326,16 @@
       "htmlReady": 2,
       "markdownReady": 2,
       "commonReady": 2,
+      "readyOverlap": 1
+    },
+    "Gram transfer links": {
+      "htmlOptions": 0,
+      "markdownOptions": 0,
+      "commonOptions": 0,
+      "optionOverlap": 1,
+      "htmlReady": 0,
+      "markdownReady": 0,
+      "commonReady": 0,
       "readyOverlap": 1
     },
     "Contacts links": {
@@ -539,6 +569,6 @@
       "readyOverlap": 1
     }
   },
-  "htmlSha256": "fbd0d9d4ad35fc0eb8740f80a35b3b4b581374b59ab70a3a2c1574b906903c75",
-  "markdownSha256": "e0ddd6eb7a5f971e9c2e84438f362da202f0b1767d2bec939686ba900283d44a"
+  "htmlSha256": "fa8745f0e218e22acfdfbf01f9c69deff73ce2a8d28f0477f80d88d0c34d5659",
+  "markdownSha256": "af478b2ccb1754fe52335407d68a09e0e8c3ab7218b9524fe7dd13b768fa9b8f"
 }
