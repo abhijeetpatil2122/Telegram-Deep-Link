@@ -17,12 +17,11 @@ mismatch stops the run before anything is posted.
 AI compose tone
 tg:addstyle
 tg://addstyle
-t.me/addstyle/<slug>
-tg://addstyle?slug=<slug>
-slug
+t.me/addstyle/
+▸ slug   (expandable blockquote)
 ```
 
-Title, link forms, parameter names. Settings paths are split by section.
+Title, base link forms, parameters in an expandable blockquote. Settings paths are split by section.
 
 ## Behaviour
 
