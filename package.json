@@ -7,7 +7,7 @@
     "node": ">=20"
   },
   "scripts": {
-    "check": "node --check src/crawl.js && node --check src/format.js && node --check src/main.js && node --check src/publish.js && node --check src/preview.js",
+    "check": "node --check src/crawl.js && node --check src/format.js && node --check src/main.js && node --check src/publish.js && node --check src/preview.js && node --check src/bot.js",
     "preview": "node src/preview.js",
     "watch": "node src/main.js"
   }

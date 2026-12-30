@@ -174,6 +174,7 @@ export function renderPost(post, items = post.items) {
   if (lines.length) parts.push(lines.map(escapeHtml).join('\n'));
   if (params.length) parts.push(`<blockquote expandable>${escapeHtml(params.join('\n'))}</blockquote>`);
   if (ready.length) parts.push(`<blockquote expandable>${escapeHtml(ready.join('\n'))}</blockquote>`);
+  parts.push('@TDeepLink');
   return parts.join('\n\n');
 }
 
@@ -192,5 +193,6 @@ export function pickSample(posts) {
 export const INTRO = [
   '<b>Telegram deep links</b>',
   'Every documented tg:// and t.me link format, in one place.\nNew links are posted automatically as Telegram adds them.',
-  'Source: corefork.telegram.org/api/links'
+  'Source: corefork.telegram.org/api/links',
+  '@TDeepLink'
 ].join('\n\n');

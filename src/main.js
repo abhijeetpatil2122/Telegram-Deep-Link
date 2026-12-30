@@ -4,6 +4,7 @@ import { promisify } from 'node:util';
 import { crawl } from './crawl.js';
 import { buildPosts, renderPost, pickSample, INTRO } from './format.js';
 import { sendMessage } from './publish.js';
+import { handleCommands, notifyAdmin } from './bot.js';
 
 const exec = promisify(execFile);
 const DATA = new URL('../data/', import.meta.url);
@@ -54,7 +55,30 @@ async function main() {
   if (firstRun) state.baseline[phase] = allKeys;
   const baseline = new Set(state.baseline[phase]);
 
+  const statsText = () => [
+    '<b>Deep Link Bot — DB</b>',
+    '',
+    `Phase: ${phase}${config.sample ? ' (sample verify)' : ''}`,
+    `Channel: ${config.channel || '@TDeepLink'}`,
+    `Formats in docs: ${result.total}`,
+    `Families: ${result.families.length}`,
+    `Catalogue posts: ${posts.length} + intro`,
+    `Posted keys — private: ${Object.keys(state.posted.private || {}).length}, channel: ${Object.keys(state.posted.channel || {}).length}`,
+    `Baseline — private: ${(state.baseline.private || []).length}, channel: ${(state.baseline.channel || []).length}`,
+    `Last checked: ${state.checkedAt || 'never'}`,
+    'Source: corefork.telegram.org/api/links',
+    '',
+    'Commands: /db'
+  ].join('\n');
+  await handleCommands({
+    state,
+    adminChatId: process.env.TELEGRAM_CHAT_ID,
+    stats: statsText,
+    save: async () => { await saveState(state); await commitState(); }
+  });
+
   let sent = 0;
+  const newPosts = [];
   const deliver = async (text, keys, silent) => {
     const message = await sendMessage({ chatId, text, silent });
     for (const key of keys) posted[key] = message.message_id;
@@ -65,7 +89,11 @@ async function main() {
   };
 
   if (config.sample && phase === 'private') {
-    if (state.sampleDone) { console.log('Sample already sent; waiting for verification.'); return; }
+    if (state.sampleDone) {
+      console.log('Sample already sent; waiting for verification.');
+      await notifyAdmin(`🔍 Watcher run: checked ${result.total} formats, no changes posted (sample waiting for verification).`);
+      return;
+    }
     for (const post of pickSample(posts)) {
       await deliver(renderPost(post), post.items.map(item => item.key), true);
       console.log(`Sample posted: ${post.title}`);
@@ -74,6 +102,7 @@ async function main() {
     await saveState(state);
     await commitState();
     console.log('Sample done. Full backlog held until verification.');
+    await notifyAdmin(`🧪 Sample sent: ${sent} sections to private chat for verification. Full backlog held.`);
     return;
   }
 
@@ -86,6 +115,7 @@ async function main() {
     const pending = post.items.filter(item => !(item.key in posted));
     if (!pending.length) continue;
     const isNew = pending.some(item => !baseline.has(item.key));
+    if (isNew) newPosts.push(post.title);
     // Backlog drops silently; genuinely new links notify.
     await deliver(renderPost(post, pending), pending.map(item => item.key), !isNew);
     console.log(`Posted (${phase}${isNew ? ', new' : ''}): ${post.title} — ${pending.length} link(s).`);
@@ -97,10 +127,14 @@ async function main() {
   state.source = result.sources;
   await saveState(state);
   console.log(`Done. Phase=${phase}, posts sent this run=${sent}, total formats=${result.total}, posts in catalogue=${posts.length}.`);
+  await notifyAdmin(sent
+    ? `✅ Watcher run (${phase}): posted ${sent} post(s)${newPosts.length ? ' — new: ' + newPosts.join(', ') : ''}. Total formats: ${result.total}.`
+    : `🔍 Watcher run (${phase}): checked ${result.total} formats, nothing new.`);
 }
 
-main().catch(error => {
+main().catch(async error => {
   console.error(error.stack || error);
+  await notifyAdmin('⚠️ Watcher run failed: ' + String(error.message || error).slice(0, 300));
   console.log('::error::Watcher failed: ' + String(error.message || error).replace(/\n/g, ' '));
   process.exitCode = 1;
 });
