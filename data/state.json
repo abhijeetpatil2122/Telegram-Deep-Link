@@ -711,7 +711,15 @@
       "tg://resolve?domain=<bot_username>&start={prefix}<referrer>": 72,
       "tg://user?id=<id>": 73,
       "tg://emoji?id=<id>": 74,
-      "tg://time?unix=<unix>&format=<format>": 75
+      "tg://time?unix=<unix>&format=<format>": 75,
+      "source:tg://addcontact": 76,
+      "source:tg://calllog": 77,
+      "source:tg://gifts": 78,
+      "source:tg://openmessage": 79,
+      "source:tg://scanqr": 80,
+      "source:tg://search": 81,
+      "source:tg://send_gift": 82,
+      "source:tg://webproxy": 83
     }
   },
   "baseline": {
@@ -1835,17 +1843,25 @@
       "tg://resolve?domain=<bot_username>&start={prefix}<referrer>",
       "tg://user?id=<id>",
       "tg://emoji?id=<id>",
-      "tg://time?unix=<unix>&format=<format>"
+      "tg://time?unix=<unix>&format=<format>",
+      "source:tg://addcontact",
+      "source:tg://calllog",
+      "source:tg://gifts",
+      "source:tg://openmessage",
+      "source:tg://scanqr",
+      "source:tg://search",
+      "source:tg://send_gift",
+      "source:tg://webproxy"
     ]
   },
   "sampleDone": true,
   "updateOffset": 706444200,
-  "checkedAt": "2026-12-30T15:29:39.916Z",
+  "checkedAt": "2026-12-30T15:32:57.522Z",
   "source": {
     "html": {
       "url": "https://corefork.telegram.org/api/links",
       "finalUrl": "https://corefork.telegram.org/api/links",
-      "sha256": "742c8fc7844b16e58e12f248aacf8782711ee420739c3fc29798129f39b88f55",
+      "sha256": "a67c723407c8682cbc350b41306224cfc2d8f3651f000ecb094201bfcc762339",
       "etag": null,
       "lastModified": null
     },
