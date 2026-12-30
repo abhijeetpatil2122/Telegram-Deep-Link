@@ -4,7 +4,7 @@ import { promisify } from 'node:util';
 import { crawl } from './crawl.js';
 import { buildPosts, renderPost, pickSample, INTRO } from './format.js';
 import { sendMessage } from './publish.js';
-import { handleCommands, notifyAdmin } from './bot.js';
+import { notifyAdmin } from './bot.js';
 
 const exec = promisify(execFile);
 const DATA = new URL('../data/', import.meta.url);
@@ -54,28 +54,6 @@ async function main() {
   const firstRun = !state.baseline[phase];
   if (firstRun) state.baseline[phase] = allKeys;
   const baseline = new Set(state.baseline[phase]);
-
-  const statsText = () => [
-    '<b>Deep Link Bot — DB</b>',
-    '',
-    `Phase: ${phase}${config.sample ? ' (sample verify)' : ''}`,
-    `Channel: ${config.channel || '@TDeepLink'}`,
-    `Formats in docs: ${result.total}`,
-    `Families: ${result.families.length}`,
-    `Catalogue posts: ${posts.length} + intro`,
-    `Posted keys — private: ${Object.keys(state.posted.private || {}).length}, channel: ${Object.keys(state.posted.channel || {}).length}`,
-    `Baseline — private: ${(state.baseline.private || []).length}, channel: ${(state.baseline.channel || []).length}`,
-    `Last checked: ${state.checkedAt || 'never'}`,
-    'Source: corefork.telegram.org/api/links',
-    '',
-    'Commands: /db'
-  ].join('\n');
-  await handleCommands({
-    state,
-    adminChatId: process.env.TELEGRAM_CHAT_ID,
-    stats: statsText,
-    save: async () => { await saveState(state); await commitState(); }
-  });
 
   let sent = 0;
   const newPosts = [];

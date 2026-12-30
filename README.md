@@ -21,7 +21,7 @@ t.me/addstyle/
 ▸ slug   (expandable blockquote)
 ```
 
-Title, blank line, base link forms, blank line, parameters one per row in an expandable blockquote, blank line, ready-to-use links in a second expandable blockquote. Settings paths are split by section. `sample: true` in config sends only representative sections privately for verification. Every post ends with a blank line + `@TDeepLink` credit. Bot side: admin `/db` command (answered on the next watcher run) and a private notification after every run — posted, nothing new, sample, or failure.
+Title, blank line, base link forms, blank line, parameters one per row in an expandable blockquote, blank line, ready-to-use links in a second expandable blockquote. Settings paths are split by section. `sample: true` in config sends only representative sections privately for verification. Every post ends with a blank line + `@TDeepLink` credit. A private notification goes to the admin after every run — posted, nothing new, sample, or failure.
 
 ## Behaviour
 
