@@ -5,6 +5,7 @@ import { crawl } from './crawl.js';
 import { buildPosts, renderPost, pickSample, INTRO } from './format.js';
 import { sendMessage } from './publish.js';
 import { notifyAdmin } from './bot.js';
+import { sourcePosts } from './source.js';
 
 const exec = promisify(execFile);
 const DATA = new URL('../data/', import.meta.url);
@@ -43,6 +44,21 @@ async function main() {
 
   const result = await crawl();
   const posts = buildPosts(result.families || []);
+  // Undocumented tg: hosts from Telegram Android source (e.g. tg://gifts).
+  try {
+    const documented = new Set();
+    for (const family of result.families || []) {
+      for (const t of family.templates || []) {
+        const host = t.match(/^tg:\/\/([A-Za-z0-9_]+)/)?.[1];
+        if (host) documented.add(host);
+      }
+    }
+    const extras = await sourcePosts(documented);
+    posts.push(...extras);
+    console.log(`Source-code extras: ${extras.map(p => p.host).join(', ') || 'none'}`);
+  } catch (error) {
+    console.log('Source-code check skipped: ' + error.message);
+  }
   const allKeys = posts.flatMap(post => post.items.map(item => item.key));
 
   let state = await readJson('state.json', null);

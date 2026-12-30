@@ -159,6 +159,11 @@ export function renderPost(post, items = post.items) {
     params = items.map(i => i.line.replace(new RegExp('^' + post.top + '/?'), '')).filter(Boolean);
     lines = [`tg://settings/${post.top}/`];
     ready = items.map(i => 'tg://settings/' + i.line);
+  } else if (post.kind === 'source') {
+    lines = [`tg:${post.host}`, `tg://${post.host}`];
+    params = post.params || [];
+    ready = [`tg://${post.host}`];
+    if (params.length) ready.push(`tg://${post.host}?` + params.map(p => `${p}=<${p}>`).join('&'));
   } else if (post.kind === 'lines') {
     lines = ['tg:settings', 'tg://settings'];
     params = items.map(i => i.line.replace('tg://settings/', ''));

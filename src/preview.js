@@ -1,8 +1,17 @@
-import { readFile } from 'node:fs/promises';
+import { crawl } from './crawl.js';
 import { buildPosts, renderPost, INTRO } from './format.js';
+import { sourcePosts } from './source.js';
 
-const catalog = JSON.parse(await readFile(new URL('../data/catalog.json', import.meta.url), 'utf8'));
-const posts = buildPosts(catalog.families || []);
+const result = await crawl();
+const posts = buildPosts(result.families || []);
+const documented = new Set();
+for (const family of result.families || []) {
+  for (const t of family.templates || []) {
+    const host = t.match(/^tg:\/\/([A-Za-z0-9_]+)/)?.[1];
+    if (host) documented.add(host);
+  }
+}
+posts.push(...await sourcePosts(documented));
 console.log(INTRO.replace(/<[^>]+>/g, '') + '\n---');
 let max = 0;
 for (const post of posts) {
