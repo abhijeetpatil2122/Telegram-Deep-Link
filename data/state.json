@@ -553,7 +553,14 @@
       "t.me/<username>/c/<collection_id>": 1648,
       "tg://resolve?domain=<username>&collection=<collection_id>": 1648,
       "t.me/auction/<slug>": 1649,
-      "tg://stargift_auction?slug=<slug>": 1649
+      "tg://stargift_auction?slug=<slug>": 1649,
+      "t.me/<bot_username>?ref=<referrer>": 1650,
+      "t.me/<bot_username>?start={prefix}<referrer>": 1650,
+      "tg://resolve?domain=<bot_username>&ref=<referrer>": 1650,
+      "tg://resolve?domain=<bot_username>&start={prefix}<referrer>": 1650,
+      "tg://user?id=<id>": 1651,
+      "tg://emoji?id=<id>": 1652,
+      "tg://time?unix=<unix>&format=<format>": 1653
     },
     "channel": {}
   },
@@ -1120,5 +1127,21 @@
       "tg://time?unix=<unix>&format=<format>"
     ]
   },
-  "checkedAt": null
+  "checkedAt": "2026-12-30T13:49:06.010Z",
+  "source": {
+    "html": {
+      "url": "https://corefork.telegram.org/api/links",
+      "finalUrl": "https://corefork.telegram.org/api/links",
+      "sha256": "ee8bfc7cafa77884d20bb563bf196fff27d8df585a8ce0f4ce0b9133dcfb2ee7",
+      "etag": null,
+      "lastModified": null
+    },
+    "markdown": {
+      "url": "https://corefork.telegram.org/api/links.md",
+      "finalUrl": "https://corefork.telegram.org/api/links.md",
+      "sha256": "af478b2ccb1754fe52335407d68a09e0e8c3ab7218b9524fe7dd13b768fa9b8f",
+      "etag": null,
+      "lastModified": null
+    }
+  }
 }
