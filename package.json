@@ -1,12 +1,14 @@
 {
   "name": "telegram-deep-link-watcher",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
-    "check": "node --check src/crawl.js && node --check src/main.js && node --check src/publish.js",
-    "crawl": "node --input-type=module -e \"import('./src/crawl.js').then(({ crawl }) => crawl())\"",
+    "check": "node --check src/crawl.js && node --check src/format.js && node --check src/main.js && node --check src/publish.js && node --check src/preview.js",
+    "preview": "node src/preview.js",
     "watch": "node src/main.js"
   }
 }
