@@ -1,4 +1,5 @@
 {
   "phase": "private",
+  "sample": true,
   "channel": "@TDeepLink"
 }

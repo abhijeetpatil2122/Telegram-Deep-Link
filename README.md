@@ -21,7 +21,7 @@ t.me/addstyle/
 ▸ slug   (expandable blockquote)
 ```
 
-Title, base link forms, parameters in an expandable blockquote. Settings paths are split by section.
+Title, blank line, base link forms, blank line, parameters one per row in an expandable blockquote, blank line, ready-to-use links in a second expandable blockquote. Settings paths are split by section. `sample: true` in config sends only representative sections privately for verification.
 
 ## Behaviour
 

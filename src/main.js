@@ -2,7 +2,7 @@ import { readFile, mkdir, writeFile } from 'node:fs/promises';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { crawl } from './crawl.js';
-import { buildPosts, renderPost, INTRO } from './format.js';
+import { buildPosts, renderPost, pickSample, INTRO } from './format.js';
 import { sendMessage } from './publish.js';
 
 const exec = promisify(execFile);
@@ -63,6 +63,19 @@ async function main() {
     if (sent % 15 === 0) await commitState();
     await sleep(2500);
   };
+
+  if (config.sample && phase === 'private') {
+    if (state.sampleDone) { console.log('Sample already sent; waiting for verification.'); return; }
+    for (const post of pickSample(posts)) {
+      await deliver(renderPost(post), post.items.map(item => item.key), true);
+      console.log(`Sample posted: ${post.title}`);
+    }
+    state.sampleDone = true;
+    await saveState(state);
+    await commitState();
+    console.log('Sample done. Full backlog held until verification.');
+    return;
+  }
 
   if (!posted.__intro__) {
     await deliver(INTRO, ['__intro__'], true);

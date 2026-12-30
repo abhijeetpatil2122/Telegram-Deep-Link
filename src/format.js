@@ -1,9 +1,13 @@
-// Simple, smart posts like @DeepLink — base link + params, never full templates:
+// Simple, smart posts like @DeepLink:
 //   <b>Auction</b>
+//
 //   tg:stargift_auction
 //   tg://stargift_auction
 //   t.me/auction/
-//   slug
+//
+//   <blockquote expandable>slug</blockquote>          (params, one per row)
+//
+//   <blockquote expandable>ready-to-use links</blockquote>
 const MAX_LEN = 3900;
 
 export function escapeHtml(value) {
@@ -81,11 +85,9 @@ function displayLines(title, templates, options = []) {
     !(p === 'username' && params.includes('bot_username')) &&
     !(/^(my stars|my grams)$/i.test(title) && ['stars','ton'].includes(p)) &&
     p !== 'query#hash');
-  const paramLine = deduped.join(', ');
   // Plain options (admin permissions, wallpaper modes, story types...).
   const plain = unique(options).filter(o => !lines.some(l => l.endsWith('/' + o)));
-  const quote = [paramLine, plain.join(', ')].filter(Boolean).join('\n');
-  return { lines: unique(lines), quote };
+  return { lines: unique(lines), params: [...deduped, ...plain], ready: unique(templates) };
 }
 
 export function buildPosts(families) {
@@ -114,12 +116,12 @@ export function buildPosts(families) {
       for (const [top, groupPaths] of [...groups.entries()].sort()) {
         const items = groupPaths.map(path => ({ key: 'tg://settings/' + path, line: path }));
         if (items.length > 8) {
-          for (const [i, part] of chunkItems(items).entries()) {
+          for (const [i, part] of chunkItems(items, 1600).entries()) {
             posts.push({ key: `settings:${top}:${i}`, title: `Settings — ${top}`, kind: 'settings-section', top, items: part });
           }
         } else small.push(...items.map(item => ({ ...item, line: 'tg://settings/' + item.line })));
       }
-      for (const [i, part] of chunkItems(small).entries()) {
+      for (const [i, part] of chunkItems(small, 1600).entries()) {
         posts.push({ key: `settings:more:${i}`, title: 'Settings — more', kind: 'lines', items: part });
       }
       continue;
@@ -148,32 +150,47 @@ export function buildPosts(families) {
 }
 
 export function renderPost(post, items = post.items) {
-  let lines, quote = '';
+  let lines, params = [], ready = [];
   if (post.kind === 'settings-main') {
     lines = ['tg:settings', 'tg://settings'];
-    quote = items.filter(i => i.key !== 'tg://settings').map(i => i.line).join(', ');
+    params = items.filter(i => i.key !== 'tg://settings').map(i => i.line);
+    ready = params.map(top => 'tg://settings/' + top);
   } else if (post.kind === 'settings-section') {
-    const relative = items.map(i => i.line.replace(new RegExp('^' + post.top + '/?'), '')).filter(Boolean);
+    params = items.map(i => i.line.replace(new RegExp('^' + post.top + '/?'), '')).filter(Boolean);
     lines = [`tg://settings/${post.top}/`];
-    quote = relative.join(', ');
+    ready = items.map(i => 'tg://settings/' + i.line);
   } else if (post.kind === 'lines') {
-    lines = [];
-    quote = items.map(i => i.line).join('\n');
+    lines = ['tg:settings', 'tg://settings'];
+    params = items.map(i => i.line.replace('tg://settings/', ''));
+    ready = items.map(i => i.line);
   } else {
-    const templates = items.map(i => i.key).filter(k => !k.startsWith('tg://contacts/') && !k.startsWith('tg://post/'));
-    ({ lines, quote } = displayLines(post.title, templates, post.options));
+    const templates = items.map(i => i.key);
+    ({ lines, params, ready } = displayLines(post.title, templates, post.options));
     if (post.readyOptions?.length && items.length === post.items.length) {
-      quote = [quote, post.readyOptions.join(', ')].filter(Boolean).join('\n');
+      params = [...params, ...post.readyOptions];
     }
   }
-  const parts = [`<b>${escapeHtml(post.title)}</b>`, ...lines.filter(Boolean).map(escapeHtml)];
-  if (quote) parts.push(`<blockquote expandable>${escapeHtml(quote)}</blockquote>`);
-  return parts.join('\n');
+  const parts = [`<b>${escapeHtml(post.title)}</b>`];
+  if (lines.length) parts.push(lines.map(escapeHtml).join('\n'));
+  if (params.length) parts.push(`<blockquote expandable>${escapeHtml(params.join('\n'))}</blockquote>`);
+  if (ready.length) parts.push(`<blockquote expandable>${escapeHtml(ready.join('\n'))}</blockquote>`);
+  return parts.join('\n\n');
+}
+
+// Representative sample for private verification — not the full backlog.
+export function pickSample(posts) {
+  const wanted = ['Referral', 'Auction', 'Wallpaper', 'Emoji', 'Settings',
+    'Settings — privacy', 'Contacts', 'Stars topup', 'Chat invite', 'TON Sites'];
+  const picked = wanted.map(t => posts.find(p => p.title === t)).filter(Boolean);
+  const rest = posts.filter(p => !picked.includes(p));
+  for (let i = 0; i < 2 && rest.length; i++) {
+    picked.push(rest.splice(Math.floor(Math.random() * rest.length), 1)[0]);
+  }
+  return picked;
 }
 
 export const INTRO = [
   '<b>Telegram deep links</b>',
-  'Every documented tg:// and t.me link format, in one place.',
-  'New links are posted automatically as Telegram adds them.',
+  'Every documented tg:// and t.me link format, in one place.\nNew links are posted automatically as Telegram adds them.',
   'Source: corefork.telegram.org/api/links'
-].join('\n');
+].join('\n\n');
