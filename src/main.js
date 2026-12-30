@@ -88,5 +88,6 @@ async function main() {
 
 main().catch(error => {
   console.error(error.stack || error);
+  console.log('::error::Watcher failed: ' + String(error.message || error).replace(/\n/g, ' '));
   process.exitCode = 1;
 });
