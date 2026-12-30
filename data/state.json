@@ -696,7 +696,22 @@
       "t.me/<bot_username>?startattach&choose=users+bots+groups+channels": 67,
       "t.me/<bot_username>?startattach=<start_parameter>&choose=users+bots+groups+channels": 67,
       "tg://resolve?domain=<bot_username>&startattach&choose=users+bots+groups+channels": 67,
-      "tg://resolve?domain=<bot_username>&startattach=<start_parameter>&choose=users+bots+groups+channels": 67
+      "tg://resolve?domain=<bot_username>&startattach=<start_parameter>&choose=users+bots+groups+channels": 67,
+      "tg://stars_topup?balance=<star_count>&purpose=<purpose>": 68,
+      "t.me/nft/<slug>": 69,
+      "tg://nft?slug=<slug>": 69,
+      "t.me/<username>?collection=<collection_id>": 70,
+      "t.me/<username>/c/<collection_id>": 70,
+      "tg://resolve?domain=<username>&collection=<collection_id>": 70,
+      "t.me/auction/<slug>": 71,
+      "tg://stargift_auction?slug=<slug>": 71,
+      "t.me/<bot_username>?ref=<referrer>": 72,
+      "t.me/<bot_username>?start={prefix}<referrer>": 72,
+      "tg://resolve?domain=<bot_username>&ref=<referrer>": 72,
+      "tg://resolve?domain=<bot_username>&start={prefix}<referrer>": 72,
+      "tg://user?id=<id>": 73,
+      "tg://emoji?id=<id>": 74,
+      "tg://time?unix=<unix>&format=<format>": 75
     }
   },
   "baseline": {
@@ -1825,5 +1840,21 @@
   },
   "sampleDone": true,
   "updateOffset": 706444200,
-  "checkedAt": null
+  "checkedAt": "2026-12-30T14:15:16.053Z",
+  "source": {
+    "html": {
+      "url": "https://corefork.telegram.org/api/links",
+      "finalUrl": "https://corefork.telegram.org/api/links",
+      "sha256": "63e3de38ce13d1e66cb26354f6eda783eb65e4e36192e99f2bed3434b9d82de3",
+      "etag": null,
+      "lastModified": null
+    },
+    "markdown": {
+      "url": "https://corefork.telegram.org/api/links.md",
+      "finalUrl": "https://corefork.telegram.org/api/links.md",
+      "sha256": "af478b2ccb1754fe52335407d68a09e0e8c3ab7218b9524fe7dd13b768fa9b8f",
+      "etag": null,
+      "lastModified": null
+    }
+  }
 }
