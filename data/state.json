@@ -1856,12 +1856,12 @@
   },
   "sampleDone": true,
   "updateOffset": 706444200,
-  "checkedAt": "2026-12-30T15:32:57.522Z",
+  "checkedAt": "2026-12-30T15:39:09.873Z",
   "source": {
     "html": {
       "url": "https://corefork.telegram.org/api/links",
       "finalUrl": "https://corefork.telegram.org/api/links",
-      "sha256": "a67c723407c8682cbc350b41306224cfc2d8f3651f000ecb094201bfcc762339",
+      "sha256": "b8bbb70b224a812e19067809a63ce9c4d0dde7c5e08ccd867d7bb64967a58ab2",
       "etag": null,
       "lastModified": null
     },
@@ -1872,5 +1872,15 @@
       "etag": null,
       "lastModified": null
     }
+  },
+  "sourceParams": {
+    "addcontact": "name",
+    "calllog": "",
+    "gifts": "backdrop,collection,currency,model,sort,symbol",
+    "openmessage": "account_user_id,chat_id,message_id,user_id",
+    "scanqr": "",
+    "search": "query",
+    "send_gift": "to,type",
+    "webproxy": ""
   }
 }
