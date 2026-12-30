@@ -45,6 +45,7 @@ async function main() {
   const result = await crawl();
   const posts = buildPosts(result.families || []);
   // Undocumented tg: hosts from Telegram Android source (e.g. tg://gifts).
+  let extras = [];
   try {
     const documented = new Set();
     for (const family of result.families || []) {
@@ -53,7 +54,7 @@ async function main() {
         if (host) documented.add(host);
       }
     }
-    const extras = await sourcePosts(documented);
+    extras = await sourcePosts(documented);
     posts.push(...extras);
     console.log(`Source-code extras: ${extras.map(p => p.host).join(', ') || 'none'}`);
   } catch (error) {
@@ -70,6 +71,22 @@ async function main() {
   const firstRun = !state.baseline[phase];
   if (firstRun) state.baseline[phase] = allKeys;
   const baseline = new Set(state.baseline[phase]);
+
+  // Param-change detection for source links: a known host whose handler
+  // gains/loses params counts as new and re-posts with the full param list.
+  state.sourceParams ||= {};
+  for (const extra of extras) {
+    const key = extra.items[0].key;
+    const sig = [...extra.params].sort().join(',');
+    if (!(key in posted)) continue;
+    if (state.sourceParams[extra.host] === undefined) {
+      state.sourceParams[extra.host] = sig; // first record, no re-post
+    } else if (state.sourceParams[extra.host] !== sig) {
+      console.log(`Source params changed: ${extra.host} [${state.sourceParams[extra.host]}] -> [${sig}]`);
+      delete posted[key];
+      baseline.delete(key);
+    }
+  }
 
   let sent = 0;
   const newPosts = [];
@@ -112,6 +129,7 @@ async function main() {
     if (isNew) newPosts.push(post.title);
     // Backlog drops silently; genuinely new links notify.
     await deliver(renderPost(post, pending), pending.map(item => item.key), !isNew);
+    if (post.kind === 'source') state.sourceParams[post.host] = [...post.params].sort().join(',');
     console.log(`Posted (${phase}${isNew ? ', new' : ''}): ${post.title} — ${pending.length} link(s).`);
   }
 
