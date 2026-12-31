@@ -1856,12 +1856,12 @@
   },
   "sampleDone": true,
   "updateOffset": 706444200,
-  "checkedAt": "2026-12-31T09:16:47.421Z",
+  "checkedAt": "2026-12-31T17:22:00.474Z",
   "source": {
     "html": {
       "url": "https://corefork.telegram.org/api/links",
       "finalUrl": "https://corefork.telegram.org/api/links",
-      "sha256": "8eea3dc47b23828c9291de47c0f5031c483b25c5fb26de0d71373bbf35118e66",
+      "sha256": "934fd2ebab069080cd4dec4915197ece71e4150baaffa5923befcb5daac5c4d7",
       "etag": null,
       "lastModified": null
     },
